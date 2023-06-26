@@ -103,12 +103,60 @@
 | `PH*EUFBLG` → `mystical`    | `PHEUFBLG` → `mystically`    |
 | `SPH*ERBLG` → `symmetrical` | `SPHERBLG` → `symmetrically` |
 
+## `ed`, `ing`, `s`, `shun`, `ly`
+
+- stable (Josiah):
+
+|                            |                             |                               |
+|----------------------------|-----------------------------|-------------------------------|
+| `STAEUBL` → `stable`       | `STA*EUBLD` → `stably`      | `STAEUBLS` → `stabilise`      |
+| `STAEUBLDZ` → `stabilised` | `STAEUBLGZ` → `stabilising` | `STAEUBLGS` → `stabilisation` |
+| `STAEUBLZ` → `stables`     | `STAEUBLT` → `stability`    | `STAEURBLS` → `stabiliser`    |
+
+- local (Josiah):
+
+|                             |                              |                            |
+|-----------------------------|------------------------------|----------------------------|
+| `KHRAL` → `local`           | `KHRA*LD` → `locally`        | `KHRALS` → `localise`      |
+| `KHRALDZ` → `localised`     | `KHRALGZ` → `localising`     | `KHRALGS` → `localisation` |
+| `KHRALZ` → `locals`         |                              |                            |
+
+- module (Josiah):
+
+|                             |                              |                           |
+|-----------------------------|------------------------------|---------------------------|
+| `PHAOULD` → `module`        | `PHAO*URLD` → `modularly`    | `PHAOURLS` → `modularise` |
+| `PHAOURLDZ` → `modularised` | `PHAOURLGZ` → `modularising` | `PHAOULGS` → `modulation` |
+| `PHAOURLT` → `modularity`   | `PHAOURLD` → `modular`       | `PHAOULDZ` → `modules`    |
+
+- revolute method 1 (Josiah):
+|                                |                                 |                              |
+|--------------------------------|---------------------------------|------------------------------|
+| `WROELT` → `revolute`          | `WRO*ERBLD` → `revolutionarily` | `WROERBLS` → `revolutionise` |
+| `WROERBLDZ` → `revolutionised` | `WROERBLGZ` → `revolutionising` | `WROERBL` → `revolution`     |
+| `WROERBLSZ` → `revolutionises` | `WRO*ERBL` → `revolutionary`    | `WROERBLZ` → `revolutions`   |
+
+- revolute method 2 (Josiah):
+|                                     |                                 |                                |
+|-------------------------------------|---------------------------------|--------------------------------|
+| `WROELT` → `revolute`               | `WRO*ERLGS` → `revolutionarily` | `WROELGZ` → `revolutionise`    |
+| `WROELGD` → `revolutionised`        | `WROELGDZ` → `revolutionising`  | `WROELGS` → `revolution`       |
+| `WROELGZ/-Z` → `revolutionise {^s}` | `WROERLGS` → `revolutionary`    | `WROELGSZ` → `revolution {^s}` |
 
 # Magnum Concepts
 
 - Magnum is not free, but I managed to learn some of its ideas from [Stan](https://github.com/stanographer/steno-dictionaries) (stanographer).
 - Magnum was created by the fastest stenographer in the world, [Mark Kislingbury](https://www.youtube.com/watch?v=nETlhthG22Q).
 - Magnum has awesome briefs that (mostly) don't conflict with plover, Lapwing etc. so Josiah theory adapts a lot of its ideas.
+## Random Rules
+
+### `-DZ` → `{^ing}`
+
+TODO
+
+### `KPW` → `emp-` or `imp-` or `amp-`
+
+TODO
 
 ## Right Hand Phrase Enders
 ### `-RPG` → `these` and `-FBL` → `those`
@@ -149,21 +197,56 @@
 
 #### `S-FPLTD` → `_ and _{.}` and `S-RBGD` → `_ and _,` (Josiah)
 
-|                               |                                      |
-|-------------------------------|--------------------------------------|
-| `U/S-FPLTD` → `you and me{.}` | `PHUPL/S-FPLTD` → `mum and dad{.}`   |
-| `UP/S-RBGD` → `up and down,`  | `TPHORT/S-RBGD` → `north and south,` |
+|                                 |                                       |
+|---------------------------------|---------------------------------------|
+| `TPH/S-FPLTD` → `in and out{.}` | `PHUPLZ/S-FPLTD` → `mums and dads{.}` |
+| `UP/S-RBGD` → `up and down,`    | `TPHORT/S-RBGD` → `north and south,`  |
 
-### `ORT` → `_ or _`
+### `ORT` → `_ or _` (Ed)
 
+TODO
 
-### `S-Z`
+#### `OFRPLT` → `_ or _{.}` and `ORBGTS` → `_ or _,` (Josiah)
+
+TODO
+ 
+### `S-Z` (Ed)
+
+TODO
 
 # Phoenix Concepts
 
-# `-FB` → `V`
+# `-FB` → `-V`
+
+brevity breast
+life live
+
+# `-RB` → `-shun`
+
 emotional emotionally
+international internationally internationally
 
 # [*BLT](https://github.com/hftf/roirpt) concepts
 
-## `WR` → `rev`
+## `WR` → `rev` (*BLT)
+
+TODO
+
+## `^STKP` → `Vnj-` (*BLT)
+
+TODO
+angel
+
+## `^STKPW` → `Vng-` (*BLT)
+
+TODO
+`^STKPWAEUPBLG` → `engage`
+
+## `TPW` or `STW` → `Vnf-`
+
+TODO (highly experimental)
+
+## `TPWH` or `STPHR` → `Vnv-`
+
+TODO (highly experimental)
+
