@@ -81,7 +81,7 @@ plaid
 
 ## `*FRB` → `rf` (Lapwing)
 
-## `-FRPB` → `urch`, `nch` or `mn`
+## `-FRPB` → `rch`, `nch` or `mn`
 
 ## `*PL` → `lp` or `pl`
 
