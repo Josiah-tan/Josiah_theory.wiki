@@ -10,6 +10,7 @@
 
 - mature:
 
+|                             |                           |                              |
 |-----------------------------|---------------------------|------------------------------|
 | `PHAFRP` → `mature`         | `PHAFRPT` → `maturity`    | `PHAFRPLGS` → `maturation`   |
 | `PHAFRPD` → `mature {^ed}`  | `PHAFRPZ` → `mature {^s}` | `PHAFRPLGS` → `maturational` |
