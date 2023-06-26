@@ -3,6 +3,7 @@
 - Nothing in Josiah theory is guaranteed to stay the same. Josiah theory has no strict rules, only guidelines.
 - Josiah theory sometimes breaks steno order but tries to do in a consistent and predictable manner
 - Josiah theory does not shy away from large keypresses per stroke and whenever convenient, it switches between orthographic and/or phonetic representations. It does not use any mnemonics (cough, cough ROPE theory)
+- avoid `-S` pluralising at all costs (`-TS` is the only exception)
 
 # Unique Ideas
 
@@ -34,7 +35,7 @@ plaid
 
 |                               |                                  |                              |
 |-------------------------------|----------------------------------|------------------------------|
-| `PHRAES` → `place`            | `PHRAERS` → `replace`             | `PHRA*EFRD` → `replaced`     |
+| `PHRAES` → `place`            | `PHRAERS` → `replace`            | `PHRA*EFRD` → `replaced`     |
 | `PHRAEFR` → `placer`          | `PHRAEFG` → `placing`            | `PHRAEFPLT` → `placement`    |
 | `PHRA*EFRPLT` → `replacement` | `PHRA*EFRG` → `replacing`        | `PHRA*ERSZ` → `replace {^s}` |
 | `PRO*U` → `produce`           | `PRO*UR` → `reproduce`           | `PRO*URBGS` → `reproduction` |
@@ -75,6 +76,17 @@ plaid
 | `^STEFRPGTS` → `as tempting as` | `^TEFRPT` → `attempt`      | `^TEFRPGT` → `attempt {^ing}` |
 | `^TEFRPTS` → `attempt {^s}`     | `^TPHEFRPT` → `in attempt` | `^TPH*EFRPTS` → `in attempts` |
 | `^TPH*EFRPTS` → `in attempt to` |                            |                               |
+
+## `-FRB` → `-mb` or `rv`
+
+## `*FRB` → `rf` (Lapwing)
+
+## `-FRPB` → `urch`, `nch` or `mn`
+
+## `*PL` → `lp` or `pl`
+
+purple
+pimple
 
 ## `*D` → `y` or `ly`
 
