@@ -7,11 +7,11 @@
 # Dictionaries
 
 - downloadable json dictionaries:
-|----------------+--------------------|
+
 | user.json      | main Josiah theory |
 | greek.json     | α β γ              |
 | stitching.json | s-p-e-l-l-i-n      |
-|----------------+--------------------|
+
 
 # Goals
 
