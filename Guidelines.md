@@ -130,6 +130,7 @@
 | `PHAOURLT` → `modularity`   | `PHAOURLD` → `modular`       | `PHAOULDZ` → `modules`    |
 
 - revolute method 1 (Josiah):
+
 |                                |                                 |                              |
 |--------------------------------|---------------------------------|------------------------------|
 | `WROELT` → `revolute`          | `WRO*ERBLD` → `revolutionarily` | `WROERBLS` → `revolutionise` |
@@ -137,6 +138,7 @@
 | `WROERBLSZ` → `revolutionises` | `WRO*ERBL` → `revolutionary`    | `WROERBLZ` → `revolutions`   |
 
 - revolute method 2 (Josiah):
+
 |                                     |                                 |                                |
 |-------------------------------------|---------------------------------|--------------------------------|
 | `WROELT` → `revolute`               | `WRO*ERLGS` → `revolutionarily` | `WROELGZ` → `revolutionise`    |
