@@ -34,7 +34,7 @@
 
 - `R*` → `re-`
 
-|                         |                                 |
+|                         |                                 |                               |
 |-------------------------|---------------------------------|-------------------------------|
 | `KURS` → `curse`        | `KR*URS` → `recurse`            | `KR*URGS` → `recursion`       |
 | `PR*URBL` → `republish` | `PR*URBLG` → `republish {^ing}` | `PR*URBLZ` → `republish {^s}` |
