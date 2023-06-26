@@ -39,4 +39,4 @@
 - To celebrate the 30,000 user.json entries added to Josiah's dictionary after 2 years of steno, Josiah_theory emerged, with the aspiration of becoming a living meme.
 - Josiah_theory attempts to combine the best parts of every theory as well as random ideas from the plover discord to make writing as short as possible especially for common phrases and words.
 - With this being said, some writing out ideas are shown and is highly recommended at times to avoid hesitation.
-
+- A book is currently being written by Prof to accompany this theory (not publicly available yet)
