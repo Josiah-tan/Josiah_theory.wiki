@@ -173,7 +173,7 @@ pimple
 
 - these concepts are not explicitly covered in plover theory (I think)
 
-# `-TD` → `ded`
+## `-TD` → `ded`
 
 
 `TPAEUTD` → `fated` `TPA*EUTD` → `faded`
@@ -253,12 +253,12 @@ TODO
 
 # Phoenix Concepts
 
-# `-FB` → `-V`
+## `-FB` → `-V`
 
 brevity breast
 life live
 
-# `-RB` → `-shun`
+## `-RB` → `-shun`
 
 emotional emotionally
 international internationally internationally
