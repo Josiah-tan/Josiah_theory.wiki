@@ -11,7 +11,7 @@
 
 ## Asterisk Handling
 
-- do it in this order:
+- do it in this order (order is highly experimental):
 - asterisk for capitalisation.
 - asterisk for contraction.
 - asterisk longest option.
