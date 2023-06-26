@@ -32,7 +32,7 @@
 | `TPRA*RBGT` → `refract`       | `TPHR*ERBGT` → `reflect`         | `TPHR*ERBGS` → `reflection`  |
 | `TPHRO*ERBGT` → `reflector`   | `TPHRUBGS` → `flux`              | `TPHR*URBGS` → `reflux`      |
 
-- `R*` → `re-`
+- `R*` → `re-` (plover?)
 
 |                         |                                 |                               |
 |-------------------------|---------------------------------|-------------------------------|
@@ -86,7 +86,7 @@
 
 - `-ckle` (Josiah):
 
-|                    |                        |
+|                    |                        |                      |
 |--------------------|------------------------|----------------------|
 | `PWUBG` → `buck`   | PW*UBLG` → `buckle`    |                      |
 | `SUBG` → `suck`    | `S*UBLG` → `suckle`    |                      |
