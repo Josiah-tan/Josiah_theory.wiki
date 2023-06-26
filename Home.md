@@ -27,6 +27,7 @@
 ## Mandatory:
 
 - understanding of at least one theory e.g. plover, Lapwing, magnum, phoenix, platinum etc.
+- A base dictionary (Josiah theory cannot completely replace your theory, yet)
 
 ## Recommended:
 
@@ -39,4 +40,21 @@
 - To celebrate the 30,000 user.json entries added to Josiah's dictionary after 2 years of steno, Josiah_theory emerged, with the aspiration of becoming a living meme.
 - Josiah_theory attempts to combine the best parts of every theory as well as random ideas from the plover discord to make writing as short as possible especially for common phrases and words.
 - With this being said, some writing out ideas are shown and is highly recommended at times to avoid hesitation.
-- A book is currently being written by Prof to accompany this theory (not publicly available yet)
+- A book is currently being written by Prof to accompany this theory (not publicly available yet).
+
+# Other Theories
+
+- Other than Josiah theory there are a bunch of other theories
+
+## Free
+
+- Josiah: brief heavy, magnum-style phrases, sort of consistent, some engineering + technical terminology, not intended to be memory intensive (yet).
+- Plover: free, somewhat consistent, has medical terminology, not brief heavy.
+- [Lapwing](https://github.com/aerickt/steno-dictionaries/wiki/Lapwing-Theory-Reference-Page): consistent, moderate writing out replacement for main.json (plover), not brief heavy.
+- [Philadelphia](https://www.dropbox.com/s/fa7fch2eocubrde/Philadelphia%20Clinic.pdf?dl=0): similar to plover?
+
+## Not Free
+
+- Magnum: brief heavy, lots of phrases
+- Phoenix: very consistent, not much emphasis on briefs, emphasis on writing out
+- StenEd: similar to plover?
