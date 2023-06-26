@@ -14,9 +14,9 @@
 - asterisk for capitalisation.
 - asterisk for contraction.
 - asterisk longest option.
-- asterisk second stroke to create compound word.
-- rarely asterisk by word frequency, because this changes depending on context (somewhat a problem in plover and magnum).
-- the more plosive one gets the asterisk (literally made this up)
+- If all else fails, the more plosive one gets the asterisk (literally made this up)
+- asterisk second stroke to differentiate between compound word.
+- Try not to asterisk by word frequency (plover and magnum do this).
 
 
 TODO
