@@ -34,7 +34,7 @@ plaid
 
 |                               |                                  |                              |
 |-------------------------------|----------------------------------|------------------------------|
-| `PHRAES` → `place`            | PHRAERS` → `replace`             | `PHRA*EFRD` → `replaced`     |
+| `PHRAES` → `place`            | `PHRAERS` → `replace`             | `PHRA*EFRD` → `replaced`     |
 | `PHRAEFR` → `placer`          | `PHRAEFG` → `placing`            | `PHRAEFPLT` → `placement`    |
 | `PHRA*EFRPLT` → `replacement` | `PHRA*EFRG` → `replacing`        | `PHRA*ERSZ` → `replace {^s}` |
 | `PRO*U` → `produce`           | `PRO*UR` → `reproduce`           | `PRO*URBGS` → `reproduction` |
