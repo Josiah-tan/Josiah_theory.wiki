@@ -11,10 +11,21 @@
 ## Asterisk Handling
 
 - asterisk for capitalisation.
+- asterisk for contraction.
 - asterisk longest option.
 - asterisk second stroke to create compound word.
 - rarely asterisk by word frequency, because this changes depending on context (somewhat a problem in plover and magnum).
-- asterisk for contraction.
+- "louder" one gets the asterisk (literally made this up)
+
+
+TODO
+`TKPHA*ET` → `meditate` `TKPHAET` → `mediate`
+`PARPT` → `participant` `PA*RPT` → `participate`
+participate
+participant
+
+played
+plaid
 
 ## `*R` or `R*` → `re-`
 
@@ -144,6 +155,15 @@
 | `WROELT` → `revolute`               | `WRO*ERLGS` → `revolutionarily` | `WROELGZ` → `revolutionise`    |
 | `WROELGD` → `revolutionised`        | `WROELGDZ` → `revolutionising`  | `WROELGS` → `revolution`       |
 | `WROELGZ/-Z` → `revolutionise {^s}` | `WROERLGS` → `revolutionary`    | `WROELGSZ` → `revolution {^s}` |
+
+# Plover Concepts
+
+- these concepts are not explicitly covered in plover theory (I think)
+
+# `-TD` → `ded`
+
+`TPAEUTD` → `fated` `TPA*EUTD` → `faded`
+
 
 # Magnum Concepts
 
