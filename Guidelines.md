@@ -10,12 +10,13 @@
 
 ## Asterisk Handling
 
+- do it in this order:
 - asterisk for capitalisation.
 - asterisk for contraction.
 - asterisk longest option.
 - asterisk second stroke to create compound word.
 - rarely asterisk by word frequency, because this changes depending on context (somewhat a problem in plover and magnum).
-- "louder" one gets the asterisk (literally made this up)
+- the more plosive one gets the asterisk (literally made this up)
 
 
 TODO
@@ -162,7 +163,9 @@ plaid
 
 # `-TD` → `ded`
 
+
 `TPAEUTD` → `fated` `TPA*EUTD` → `faded`
+ended
 
 
 # Magnum Concepts

@@ -1,4 +1,5 @@
 - Welcome to the Josiah_theory wiki!
+- Josiah stands for "Just One Stroke It All Ha-ha-ha".
 
 # Demo Video
 
