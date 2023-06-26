@@ -112,7 +112,7 @@ pimple
 
 |                    |                        |                      |
 |--------------------|------------------------|----------------------|
-| `PWUBG` → `buck`   | PW*UBLG` → `buckle`    |                      |
+| `PWUBG` → `buck`   | `PW*UBLG` → `buckle`   |                      |
 | `SUBG` → `suck`    | `S*UBLG` → `suckle`    |                      |
 | `SEUBG` → `sick`   | `S*EUBLG` → `sickle`   | `S*EUBGD` → `sickly` |
 | `PEUBG` → `pick`   | `P*EUBLG` → `pickle`   |                      |
