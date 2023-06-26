@@ -8,6 +8,8 @@
 
 - downloadable json dictionaries:
 
+| dictionary     | description        |
+|----------------+--------------------|
 | user.json      | main Josiah theory |
 | greek.json     | α β γ              |
 | stitching.json | s-p-e-l-l-i-n      |
@@ -36,5 +38,5 @@
 - Concerned members of the community began questioning Josiah's sanity, and in 23/11/2022, [Kaoffie](https://github.com/Kaoffie) unveiled the hidden meaning behind Josiah's name, [`"Josiah" stands for "Just one stroke it all hahahahaha"`](https://discord.com/channels/136953735426473984/1034560345638969444/1044628295406321684)
 - To celebrate the 30,000 user.json entries added to Josiah's dictionary after 2 years of steno, Josiah_theory emerged, with the aspiration of becoming a living meme.
 - Josiah_theory attempts to combine the best parts of every theory as well as random ideas from the plover discord to make writing as short as possible especially for common phrases and words.
-- With this being said, some writing out is still recommended to avoid hesitation.
+- With this being said, some writing out ideas are shown and is highly recommended at times to avoid hesitation.
 
