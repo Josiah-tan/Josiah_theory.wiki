@@ -464,7 +464,7 @@ TODO (highly experimental)
 
 ## `Bl` → `low` or `lo`
 
-- idea adapted from [video](https://youtu.be/zlhsMTVkIfs?t=1810)
+- Ideas adapted from "speak steno to me" [video](https://youtu.be/zlhsMTVkIfs?t=1810)
 
 |                       |                          |                      |
 |-----------------------|--------------------------|----------------------|
@@ -478,7 +478,7 @@ TODO (highly experimental)
 
 ## `-FBG` → `stic`
 
-- ideas adapted from [video](https://youtu.be/zlhsMTVkIfs?t=1618)
+- Ideas adapted from "speak steno to me" [video](https://youtu.be/zlhsMTVkIfs?t=1618)
 
 |                                   |                              |                                 |
 |-----------------------------------|------------------------------|---------------------------------|
