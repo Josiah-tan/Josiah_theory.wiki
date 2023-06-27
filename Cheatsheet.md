@@ -291,7 +291,7 @@ plaid
 
 |                     |                      |
 |---------------------|----------------------|
-| `TPAEUTD` → `fated` | TPA*EUTD` → `faded`  |
+| `TPAEUTD` → `fated` | `TPA*EUTD` → `faded`  |
 | `EPBTD` → `ended`   | `*EPBTD` → `end the` |
 
 ## `SPW` → `a/e/int`
