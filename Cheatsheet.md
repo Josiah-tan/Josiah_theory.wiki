@@ -140,9 +140,9 @@ plaid
 
 ## `-FRL` → `ml`
 
-|                        |
+|                        |                        |
 |------------------------|------------------------|
-| `^TPHEUFRL` → `animal` | `^TPEUFRL` → `optimal` | 
+| `^TPHEUFRL` → `animal` | `^TPEUFRL` → `optimal` |
 
 ## `*PL` → `lp` or `pl`
 
