@@ -3,7 +3,7 @@
 
 # Demo Video
 
-- Here's a [quick demo void](https://www.youtube.com/watch?v=dHQgZ08L4V8) (1 min) of Josiah using Josiah theory.
+- Here's a [quick demo video](https://www.youtube.com/watch?v=dHQgZ08L4V8) (1 min) of Josiah using Josiah theory.
 
 # Dictionaries
 
