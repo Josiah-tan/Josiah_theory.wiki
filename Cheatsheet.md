@@ -272,7 +272,7 @@ plaid
 | `TPH-RBGS` → `in,`  | `TPR-RBGS` → `for,`   | `KWR-RBGS` → `why{,}` |
 | `SEURPBGS` → `sin,` | `SEURPBGSZ` → `sins,` |                       |
 
-### `-RBGTS` → `s`, and  `-RBGT` → `,` (Josiah)
+### `-RBGTS` → `s,` and  `-RBGT` → `,` (Josiah)
 
 |                         |                           |
 |-------------------------|---------------------------|
@@ -306,7 +306,7 @@ plaid
 | `SPWA*EPBZ` → `antennaes`   | `SPWA*GS` → `antagonist`       | `SPWA*GSZ` → `antagonists`      |
 | `SPWAFBG` → `antagonistic`  | `SPWAGZ` → `antagonise`        | `SPWAGSZ` → `antagonises`       |
 
-## `AO` → `esis`
+## `AO` → `esi`
 
 |                              |                                 |
 |------------------------------|---------------------------------|
