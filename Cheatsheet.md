@@ -288,6 +288,33 @@ plaid
 
 ## `SPW` → `a/e/int`
 
+|                             |                                |                                 |
+|-----------------------------|--------------------------------|---------------------------------|
+| `SPWRAEPB` → `entertain`    | `SPWRAEPBG` → `entertaining`   | `SPWRAEPBD` → `entertained`     |
+| `SPWRAERPB` → `entertainer` | `SPWRAEPBZ` → `entertains`     | `SPWRAEFRPBT` → `entertainment` |
+| `SPWERP` → `interp`         | `SPW*ERP` → `internship`       | `SPWERPLT` → `interment`        |
+| `SPW*ERPLT` → `interpolate` | `SPW*ERPLGS` → `interpolation` | `SPW*ERPLTD` → `interpolated`   |
+| `SPWAEPB` → `antenna`       | `SPWA*EPB` → `antennae`        | `SPWAEPBZ` → `antennas`         |
+| `SPWA*EPBZ` → `antennaes`   | `SPWA*GS` → `antagonist`       | `SPWA*GSZ` → `antagonists`      |
+| `SPWAFBG` → `antagonistic`  | `SPWAGZ` → `antagonise`        | `SPWAGSZ` → `antagonises`       |
+
+## `AO` → `esis`
+
+|                              |                                 |
+|------------------------------|---------------------------------|
+| `KAOPBS` → `consistency`     | `KAOPBT` → `consistent`         |
+| `RAO*FT` → `resist`          | `RAOFT` → `roost`               |
+| `RAO*FRT` → `resistor`       | `RAOFRT` → `rooster`            |
+| `RAO*FGT` → `resisting`      | `RAOFGT` → `roosting`           |
+| `RAO*FTD` → `resisted`       | `RAOFTD` → `roosted`            |
+| `RAO*FPBLT` → `resilient`    | `RAO*FPBLS` → `resilience`      |
+| `RAO*FPBT` → `resistant`     | `RAO*FPBS` → `resistance`       |
+| `RAO*FBT` → `resistive`      | `RAO*FBTD` → `resistivity`      |
+| `RAO*FBL` → `resistible`     | `^RAO*FBL` → `irresistible`     |
+| `RAO*FBLD` → `resistibly`    | `^RAO*FBLD` → `irresistibly`    |
+| `RAO*FBLT` → `resistibility` | `^RAO*FBLT` → `irresistibility` |
+
+
 # Magnum Concepts
 
 - Magnum is not free, but I managed to learn some of its ideas from [Stan](https://github.com/stanographer/steno-dictionaries) (stanographer).
@@ -358,7 +385,7 @@ plaid
 | `PR-TSDZ` → `were this`        | `PR-LGTS` → `were that`        |
 | `WR-TSDZ` → `where this`       | `WR-LGTS` → `where that`       |
 
-## `-BLS` → `their` `*BLS` → `they're`
+### `-BLS` → `their`, `*BLS` → `they're`
 
 |                          |                            |
 |--------------------------|----------------------------|
@@ -369,6 +396,24 @@ plaid
 | `TPHOBLS` → `no their`   | `TPHO*BLS` → `no they're`  |
 | `WHABLS` → `what their`  | `WHA*BLS` → `what they're` |
 
+### `-T` → `it`, `*T` → `the` (Josiah)
+
+- magnum switches the order
+
+|                       |                        |
+|-----------------------|------------------------|
+| `TPH-T` → `in it`     | `TPH*T` → `in the`     |
+| `W-PBT` → `within it` | `W*PBT` → `within the` |
+
+### `-PL` → `me`, `*PL` → `my`, `*FPL` → `them`
+
+|                     |                     |                        |
+|---------------------|---------------------|------------------------|
+| `TPH-PL` → `in me`  | `TPH*PL` → `in my`  | `TPH*FPL` → `in them`  |
+| `TPR-PL` → `for me` | `TPR*PL` → `for my` | `TPR*FPL` → `for them` |
+| `^TPH-PL` → `on me` | `^TPH*PL` → `on my` | `^TPH*FPL` → `on them` |
+
+`
 # Ed Varallo concepts
 ## Wildcard
 
