@@ -513,7 +513,7 @@ TODO (highly experimental)
 
 TODO (highly experimental)
 
-# Donna Urlaub concepts
+# [Donna Urlaub](https://urlaubbowen.com/employees/donna-urlaub/) Concepts
 
 ## `Bl` → `low` or `lo`
 
@@ -542,3 +542,28 @@ TODO (highly experimental)
 | `PWHREUFBG` → `ballistic`         | `TPHAEFBG` → `narcissistic`  | `TPHAR/SEUFBG` → `narcissistic` |
 | `TPAEFBG` → `fantastic`           | `STPA*PBG` → `fantastic`     | `^TPEFBG` → `euphemistic`       |
 | `KWRAOUF/PHEUFBG` → `euphemistic` |                              |                                 |
+
+# Philadelphia
+
+### Right Hand Phrase Enders
+
+## `*Z` → `his` `-Z` → `has` (Josiah)
+
+- Philadelphia uses `-Z` → `his` (conflict prone)
+
+|                               |                           |
+|-------------------------------|---------------------------|----------------------------|---------------------------|
+| `HOUS` → `how is`             | `HO*US` → `how's`         | `TP*Z` → `if his`          | `TK*Z` → `did his`        |
+| `HOUZ` → `house`              | `HO*UZ` → `how his`       | `WOUF` → `would have`      | `WO*Z` → `would his`      |
+| `*FZ` → `of his`              | `S*Z` → `is his`          | `WR-Z` → `where has`       | `WR*Z` → `where his`      |
+| `TO*Z` → `to his`             | `TPRA*UZ` → `from his`    | `HR-S` → `also`            | `HR*S` → `{>}ls`          |
+| `PW-FS` → `bfs`               | `PW*FZ` → `before his`    | `HR-Z` → `wills`           | `HR*Z` → `will his`       |
+| `W-S` → `ws`                  | `W*Z` → `with his`        | `KWR-Z` → `why has`        | `KWR*Z` → `why his`       |
+| `TPHAOUFPBLD` → `New Zealand` | `TPH*Z` → `in his`        | `THAZ` → `that has`        | `THA*Z` → `that his`      |
+| `A*FZ` → `after his`          | `^TPH*Z` → `on his`       | `TKPWA*EUFBZ` → `gave his` | `TO*ELDZ` → `told his`    |
+| `^TPH-S` → `in as`            | `^STPH` → `as in`         | `PHAEUBGZ` → `makes`       | `PHA*EUBGZ` → `make his`  |
+| `WH*S` → `when's`             | `WH-S` → `when is`        | `SO*ELDZ` → `sold his`     | `KA*ULDZ` → `called his`  |
+| `WH-Z` → `when has`           | `WH*Z` → `when his`       | `KAULZ` → `calls`          | `KA*ULZ` → `call his`     |
+| `WHAZ` → `what has`           | `WHA*Z` → `what his`      | `SELZ` → `sells`           | `S*ELZ` → `sell his`      |
+| `KH-Z` → `which has`          | `KH*Z` → `which his`      | `PWAOEUZ` → `buys`         | `PWAO*EUZ` → `buy his`    |
+| `WRAOEUTS` → `writes`         | `WRAO*EUTS` → `write his` | `TKPWEUFBZ` → `gives`      | `TKPW*EUFBZ` → `give his` |
