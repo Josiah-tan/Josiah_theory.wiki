@@ -424,6 +424,7 @@ TODO
 
 ## `*S` → `-st`
 
+|                  |                   |
 |------------------|-------------------|
 | `PW*ES` → `best` | `HR*EUS` → `list` |
 
@@ -431,6 +432,7 @@ TODO
 
 ### `STKPW` → `integ` (*BLT)
 
+|                            |                                |                                   |
 |----------------------------|--------------------------------|-----------------------------------|
 | `STKPWRAEUT` → `integrate` | `STKPWRAEUGS` → `integration`  | `STKPWRAEUTD` → `integrated`      |
 | `STKPWRAL` → `integral`    | `STKPWREUT` → `integrity`      | `STKPWRAEURT` → `integrator`      |
