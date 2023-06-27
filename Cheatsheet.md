@@ -420,6 +420,12 @@ TODO
 | `SKPHOERBL` → `emotional`   | `SKPHO*ERBLD` → `emotionally` |
 | `SPWERBL` → `international` | `SPW*ERBLD` → `intentionally` |
 
+
+## `*S` → `-st`
+
+|------------------|-------------------|
+| `PW*ES` → `best` | `HR*EUS` → `list` |
+
 # [*BLT](https://github.com/hftf/roirpt) concepts
 
 ### `STKPW` → `integ` (*BLT)
