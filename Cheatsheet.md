@@ -67,6 +67,14 @@ TODO
 played
 plaid
 
+### `AE` → `'s` (gfixler & Josiah)
+
+|                         |                         |
+|-------------------------|-------------------------|
+| `WRAET` → `where's it`  | `WR-TS` → `where is it` |
+| `KWRA*ET` → `why's the` | `KWR*FT` → `why is the` |
+| `WHAET` → `what's it`   | `WHAEFT` → `what is it` |
+
 ## `*R` or `R*` → `re-`
 
 - `*R` → `re-` (Josiah)
