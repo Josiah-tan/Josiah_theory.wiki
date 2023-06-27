@@ -517,7 +517,7 @@ TODO (highly experimental)
 
 ## `Bl` → `low` or `lo`
 
-- Ideas adapted from "speak steno to me" [video](https://youtu.be/zlhsMTVkIfs?t=1810)
+- Ideas adapted from "talk steno to me" [video](https://youtu.be/zlhsMTVkIfs?t=1810)
 
 |                       |                          |                      |
 |-----------------------|--------------------------|----------------------|
@@ -531,7 +531,7 @@ TODO (highly experimental)
 
 ## `-FBG` → `stic`
 
-- Ideas adapted from "speak steno to me" [video](https://youtu.be/zlhsMTVkIfs?t=1618)
+- Ideas adapted from "talk steno to me" [video](https://youtu.be/zlhsMTVkIfs?t=1618)
 
 |                                   |                              |                                 |
 |-----------------------------------|------------------------------|---------------------------------|
@@ -549,7 +549,7 @@ TODO (highly experimental)
 
 ## `*Z` → `his` `-Z` → `has` (Josiah)
 
-- Philadelphia uses `-Z` → `his` (conflict prone)
+- Philadelphia uses `-Z` → `his` (very conflict prone)
 
 |                               |                           |
 |-------------------------------|---------------------------|----------------------------|---------------------------|
