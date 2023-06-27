@@ -416,6 +416,7 @@ TODO
 
 - usually `-RB` → `sh` but it can be `-shun` sometimes
 
+|                             |                               |
 |-----------------------------|-------------------------------|
 | `SKPHOERBL` → `emotional`   | `SKPHO*ERBLD` → `emotionally` |
 | `SPWERBL` → `international` | `SPW*ERBLD` → `intentionally` |
