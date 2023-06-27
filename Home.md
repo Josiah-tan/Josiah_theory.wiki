@@ -7,7 +7,7 @@
 
 # Dictionaries
 
-- downloadable json dictionaries:
+- [downloadable](https://github.com/Josiah-tan/Josiah_theory) json dictionaries:
 
 | dictionary     | description        |
 |----------------|--------------------|

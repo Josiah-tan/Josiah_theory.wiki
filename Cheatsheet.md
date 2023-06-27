@@ -15,17 +15,55 @@
 - asterisk for capitalisation.
 - asterisk for contraction.
 - asterisk longest option.
-- If all else fails, the more plosive one gets the asterisk (literally made this up)
 - asterisk second stroke to differentiate between compound word.
+- asterisk change order with`^` → `a` (experimental)
+- If all else fails, the more plosive one gets the asterisk (literally made this up - highly experimental)
 - Try not to asterisk by word frequency (plover and magnum do this).
 
 
-TODO
-`TKPHA*ET` → `meditate` `TKPHAET` → `mediate`
-`PARPT` → `participant` `PA*RPT` → `participate`
-participate
-participant
+### Capitalisation
 
+- Lapwing uses `#` and that's probably a good alternative
+
+|                     |                      |                    |                     |
+|---------------------|----------------------|--------------------|---------------------|
+| `PWOB` → `bob`      | `PWO*B` → `Bob`      | `SKWRABG` → `jack` | `SKWRA*BG` → `Jack` |
+| `PHROFR` → `plover` | `PHRO*FR` → `Plover` |                    |                     |
+
+### Contractions
+
+|                       |                      |                     |
+|-----------------------|----------------------|---------------------|
+| `S-PLS` → `system is` | `S*PLS` → `system's` | `S-PLZ` → `systems` |
+| `SOPBS` → `son is`    | `SO*PBS` → `son's`   | `SOPBZ` → `sons`    |
+| `PHOPLS` → `mom is`   | `PHO*PLS` → `mom's`  | `PHOPLZ` → `moms`   |
+
+### Longest Option
+
+|                       |                         |
+|-----------------------|-------------------------|
+| `TKPHAET` → `mediate` | `TKPHA*ET` → `meditate` |
+| `HOEUR` → `hero`      | `HO*EUR` → `hurry`      |
+| `SEUG` → `sig`        | `S*EUG` → `significant` |
+
+### Compound Words
+
+|                               |                               |
+|-------------------------------|-------------------------------|
+| `SPAEUS/PHAPB` → `space man`  | `SPAEUS/PHA*PB` → `spaceman`  |
+| `HOEPL/PHAED` → `home made`   | `HOEPL/PHA*ED` → `homemade`   |
+| `WORLD/WAOEUD` → `world wide` | `WORLD/WAO*EUD` → `worldwide` |
+
+
+<!-- ### `*^` → `a` change order -->
+<!---->
+<!-- |                         |                        | -->
+<!-- |-------------------------|------------------------| -->
+<!-- | -->
+<!-- | -->
+
+TODO
+`PARPT` → `participant` `PA*RPT` → `participate`
 played
 plaid
 
@@ -79,14 +117,39 @@ plaid
 
 ## `-FRB` → `-mb` or `rv`
 
+|                    |                   |                           |
+|--------------------|-------------------|---------------------------|
+| `HREUFRB` → `limb` | `SEFRB` → `serve` | `HRAFRBGS` → `lambertian` |
+
 ## `*FRB` → `rf` (Lapwing)
+
+|                   |                     |
+|-------------------|---------------------|
+| `S*UFRB` → `surf` | `TPH*EFRB` → `nerf` |
 
 ## `-FRPB` → `rch`, `nch` or `mn`
 
+|                     |                      |                         |
+|---------------------|----------------------|-------------------------|
+| `HRUFRPB` → `lurch` | `HR*UFRPB` → `lunch` | `HRAFRPBT` → `laminate` |
+
+## `-FRPL` → `mm`
+|                        |                           |                         |
+|------------------------|---------------------------|-------------------------|
+| HOEFRPLD` → `homemade` | `HO*EFRPLD` → `home made` | `^TPEUFRPL` → `optimum` | `
+
+## `-FRL` → `ml`
+
+|                        |
+|------------------------|------------------------|
+| `^TPHEUFRL` → `animal` | `^TPEUFRL` → `optimal` | 
+
 ## `*PL` → `lp` or `pl`
 
-purple
-pimple
+|                         |                      |
+|-------------------------|----------------------|
+| `P*URPL` → `purple`     | `PEUFRPL` → `pimple` |
+| `WO*RPLS` → `workplace` | `WORPLZ` → `worms`   |
 
 ## `*D` → `y` or `ly`
 
@@ -153,7 +216,7 @@ pimple
 | `PHAOURLDZ` → `modularised` | `PHAOURLGZ` → `modularising` | `PHAOULGS` → `modulation` |
 | `PHAOURLT` → `modularity`   | `PHAOURLD` → `modular`       | `PHAOULDZ` → `modules`    |
 
-- revolute method 1 (Josiah):
+- revolute method 1 (Josiah - preferred):
 
 |                                |                                 |                              |
 |--------------------------------|---------------------------------|------------------------------|
@@ -169,44 +232,122 @@ pimple
 | `WROELGD` → `revolutionised`        | `WROELGDZ` → `revolutionising`  | `WROELGS` → `revolution`       |
 | `WROELGZ/-Z` → `revolutionise {^s}` | `WROERLGS` → `revolutionary`    | `WROELGSZ` → `revolution {^s}` |
 
+## `-FR`→ `me` and `*FR` → `my` (Josiah)
+
+- use only whenever `-PL` is not available because it is used by something else
+
+|                       |                        |                          |
+|-----------------------|------------------------|--------------------------|
+| `HOEFRLD` → `hold me` | `HO*EFRLD` → `hold my` | `HO*EFPL` → `hold them`  |
+| `TOEFRLD` → `told me` | `TO*EFRLD` → `told my` | `TO*EFPLD` → `told them` |
+| `TEFRLZ` → `tells me` | `T*EFRLZ` → `tells my` | `T*EFPLZ` → `tells them` |
+
+## `-FPLT` → `{.}` (plover)
+
+|                           |                         |                            |
+|---------------------------|-------------------------|----------------------------|
+| `HEFPLT` → `hell{.}`      | `SEUFPBLT` → `sin{.}`   | `SEUFPBLTS` → `sins{.}`    |
+| `THEUFPBLGT` → `thing{.}` | `SEUFPBLGT` → `sing{.}` | `S*EUFPBLGT` → `single{.}` |
+
+### `*FPLT` → `t{.}` (Josiah)
+
+|                          |                            |
+|--------------------------|----------------------------|
+| `HRAOEUFPLT` → `life{.}` | `HRAO*EUFPLT` → `light{.}` |
+| `PAOUFRPLT` → `pure{.}`  | `PAO*UFRPLT` → `purity{.}` |
+
+
+## `-RBGS` → `,` (plover)
+
+|                     |                       |                       |
+|---------------------|-----------------------|-----------------------|
+| `TPH-RBGS` → `in,`  | `TPR-RBGS` → `for,`   | `KWR-RBGS` → `why{,}` |
+| `SEURPBGS` → `sin,` | `SEURPBGSZ` → `sins,` |                       |
+
+### `-RBGTS` → `s`, and  `-RBGT` → `,` (Josiah)
+
+|                         |                           |
+|-------------------------|---------------------------|
+| `HRAOEURBGT` → `light,` | `HRAOEURBGTS` → `lights,` |
+| `SPEURBGT` → `spirit,`  | `SPEURBGTS` → `spirits,`  |
+
+
+
 # Plover Concepts
 
 - these concepts are not explicitly covered in plover theory (I think)
 
 ## `-TD` → `ded`
 
+- sometimes *TD in the case of conflict
 
-`TPAEUTD` → `fated` `TPA*EUTD` → `faded`
-ended
+|                     |                      |
+|---------------------|----------------------|
+| `TPAEUTD` → `fated` | TPA*EUTD` → `faded`  |
+| `EPBTD` → `ended`   | `*EPBTD` → `end the` |
 
+## `SPW` → `a/e/int`
 
 # Magnum Concepts
 
 - Magnum is not free, but I managed to learn some of its ideas from [Stan](https://github.com/stanographer/steno-dictionaries) (stanographer).
 - Magnum was created by the fastest stenographer in the world, [Mark Kislingbury](https://www.youtube.com/watch?v=nETlhthG22Q).
 - Magnum has awesome briefs that (mostly) don't conflict with plover, Lapwing etc. so Josiah theory adapts a lot of its ideas.
+
 ## Random Rules
 
 ### `-DZ` → `{^ing}`
 
-TODO
+|                         |                     |                     |
+|-------------------------|---------------------|---------------------|
+| `WEUPBGDZ` → `winning`  | `WEUPBDZ` → `winds` | `WEUPBG` → `wing`   |
+| `W*EUPBGDZ` → `winking` | `SOBG` → `sock`     | `SOBDZ` → `sobbing` |
 
-### `KPW` → `emp-` or `imp-` or `amp-`
+### `KPW` → `i/e/amp-`
 
-TODO
+|                                 |                             |                              |
+|---------------------------------|-----------------------------|------------------------------|
+| `KPWROFB` → `improv`            | `KPWRO*FB` → `improve`      | `KPWRO*FPLT` → `improvement` |
+| `KPWRO*FBDZ` → `improving`      | `KPWRO*FBD` → `improved`    | `KPWROEFBS` → `improvise`    |
+| `KPWROEFGS` → `improvisation`   | `KPWROEFBZ` → `improvising` | `KPWROEFBSZ` → `improvises`  |
+| `KPWOUR` → `empower`            | `KPWOURPLT` → `empowerment` | `KPWOURG` → `empowering`     |
+| `KPWHREUF` → `amplify`          | `KPWHREUFR` → `amplifier`   | `KPWHREUFD` → `amplified`    |
+| `KPWHREUFBGS` → `amplification` | `KPWHREUFG` → `amplifying`  | `KPWHREUFZ` → `amplifies`    |
+
+### `-PBLGS` → `-jshun`
+
+- advanced steno moment 001 [source](https://www.youtube.com/watch?v=g8eoSeAeY2U)
+
+|                        |                                  |
+|------------------------|----------------------------------|
+| `PHAPBLG` → `imagine`  | `PHAPBLGS` → `imagination`       |
+| `REPBLGT` → `reject`   | `REPBLGS` → `rejection`          |
+| `PROPBLGT` → `project` | `PROPBLGS` → `projection`        |
+| `ORPBLG` → `origin`    | `ORPBLGS` → `origination`        |
+| `TPREUPBLG` → `fridge` | `TPR*EURPBLGS` → `refrigeration` |
+| `SUPBLGT` → `subject`  | `SUPBLGS` → `subjection`         |
 
 ## Right Hand Phrase Enders
+
+### `*RBG` → `your`
+
+- advanced steno moment 003 [source](https://www.youtube.com/watch?v=K3p_EdApEXY)
+
+|                         |                             |                               |
+|-------------------------|-----------------------------|-------------------------------|
+| `W*RBG` → `with your`   | `K*RBG` → `can your`        | `S*RBG` → `is your`           |
+| `^S*RBG` → `as your`    | `TPH*RBG` → `in your`       | `R*RBG` → `are your`          |
+
 ### `-RPG` → `these` and `-FBL` → `those`
+
+- advanced steno moment 004 [source](https://youtu.be/MAKOWXLQIks?t=96)
 
 |                                |                                |
 |--------------------------------|--------------------------------|
-| `TPR-RPG` → `for these`        | `TPR-FBL` → `for those`        |
-| `TPRAURPG` → `from these`      | `TPRAUFBL` → `from those`      |
-| `PR-RPG` → `were these`        | `PR-FBL` → `were those`        |
-| `WR-RPG` → `where these`       | `WR-FBL` → `where those`       |
 | `SPH-FRPG` → `some of these`   | `SPH*FBL` → `some of those`    |
 | `^TPHR-RPG` → `a lot of these` | `^TPHR-FBL` → `a lot of those` |
 | `^TPH-RPG` → `on these`        | `^TPH-FBL` → `on those`        |
+| `^T-RPG` → `at these`          | `^T-FBL` → `at those`          |
 
 ### `-TSDZ` → `this` and `-LGTS` → `that`
 
@@ -216,11 +357,19 @@ TODO
 | `TPRAUTSDZ` → `from this`      | `TPRAULGTS` → `from that`      |
 | `PR-TSDZ` → `were this`        | `PR-LGTS` → `were that`        |
 | `WR-TSDZ` → `where this`       | `WR-LGTS` → `where that`       |
-| `SPH-FTSDZ` → `some of this`   | `SPH-FLGTS` → `some of that`   |
-| `^TPHR-TSDZ` → `a lot of this` | `^TPHR-LGTS` → `a lot of that` |
-| `^TPH-TSDZ` → `on this`        | `^TPH-LGTS` → `on that`        |
 
-# Ed concepts
+## `-BLS` → `their` `*BLS` → `they're`
+
+|                          |                            |
+|--------------------------|----------------------------|
+| `TPR-BLS` → `for their`  | `TPR*BLS` → `for they're`  |
+| `WR-BLS` → `where their` | `WR*BLS` → `where they're` |
+| `KWR-BLS` → `why their`  | `KWR*BLS` → `why they're`  |
+| `PWH-BLS` → `but their`  | `PWH*BLS` → `but they're`  |
+| `TPHOBLS` → `no their`   | `TPHO*BLS` → `no they're`  |
+| `WHABLS` → `what their`  | `WHA*BLS` → `what they're` |
+
+# Ed Varallo concepts
 ## Wildcard
 
 - multistroke phrases using a wildcard stroke
@@ -265,6 +414,13 @@ international internationally internationally
 
 # [*BLT](https://github.com/hftf/roirpt) concepts
 
+### `STKPW` → `integ` (*BLT)
+
+|----------------------------|--------------------------------|-----------------------------------|
+| `STKPWRAEUT` → `integrate` | `STKPWRAEUGS` → `integration`  | `STKPWRAEUTD` → `integrated`      |
+| `STKPWRAL` → `integral`    | `STKPWREUT` → `integrity`      | `STKPWRAEURT` → `integrator`      |
+| `STKPWRABL` → `integrable` | `STKPWRA*EUT` → `disintegrate` | `STKPWRA*EUGS` → `disintegration` |
+
 ## `WR` → `rev` (*BLT)
 
 TODO
@@ -287,3 +443,32 @@ TODO (highly experimental)
 
 TODO (highly experimental)
 
+# Donna Urlaub concepts
+
+## `Bl` → `low` or `lo`
+
+- idea adapted from [video](https://youtu.be/zlhsMTVkIfs?t=1810)
+
+|                       |                          |                      |
+|-----------------------|--------------------------|----------------------|
+| `SKWREBL` → `jello`   | `PEUBL` → `pillow`       | `TPEBL` → `fellow`   |
+| `TPEBL` → `fellow`    | `PHEBL` → `mellow`       | `PWEBL` → `below`    |
+| `PWHR*EBL` → `bellow` | `PWHROE` → `blow`        | `PW-BL` → `blow`     |
+| `PWEUBL` → `billow`   | `SWABL` → `swallow`      | `HO*BL` → `hollow`   |
+| `HOBL` → `hobble`     | `SHABL` → `shallow`      | `WAUBL` → `wallow`   |
+| `WABL` → `wallow`     | `^PWRAEL` → `umbrella`   | `UFRBL` → `umbrella` |
+| `PWREBL` → `umbrella` | `PWEUBLDZ` → `billowing` |                      |
+
+## `-FBG` → `stic`
+
+- ideas adapted from [video](https://youtu.be/zlhsMTVkIfs?t=1618)
+
+|                                   |                              |                                 |
+|-----------------------------------|------------------------------|---------------------------------|
+| `PHRAFBG` → `plastic`             | `SPAFBG` → `spastic`         | `STAFBG` → `statistic`          |
+| `^STREUFBG` → `asterisk`          | `TKRAFBG` → `drastic`        | `TKPWHREUFBG` → `logistic`      |
+| `TKPWHR*EUBG` → `logic`           | `TKPWHREUBG` → `Glick`       | `TKPWHR*EUFBLG` → `logistical`  |
+| `TKPWHREUFBLG` → `logistically`   | `KREUFBG` → `characteristic` | `^TPHEUFBG` → `optimistic`      |
+| `PWHREUFBG` → `ballistic`         | `TPHAEFBG` → `narcissistic`  | `TPHAR/SEUFBG` → `narcissistic` |
+| `TPAEFBG` → `fantastic`           | `STPA*PBG` → `fantastic`     | `^TPEFBG` → `euphemistic`       |
+| `KWRAOUF/PHEUFBG` → `euphemistic` |                              |                                 |

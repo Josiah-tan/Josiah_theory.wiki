@@ -38,6 +38,6 @@
 
 # latex
 
-# Aerick
+## Aerick
 
 - latex demo [video](https://www.youtube.com/watch?v=UYqK5C6iw10)
