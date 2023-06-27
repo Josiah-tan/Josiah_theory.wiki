@@ -190,7 +190,7 @@ plaid
 | `PH*EUFBLG` → `mystical`    | `PHEUFBLG` → `mystically`    |
 | `SPH*ERBLG` → `symmetrical` | `SPHERBLG` → `symmetrically` |
 
-## `ed`, `ing`, `s`, `shun`, `ly`
+## `-DZ` → `ised`, `-GDZ` →` ise-ing`, `-S` → `ise`, `-FGS` → `ise-shun`, `-SZ` → `ises`
 
 - stable (Josiah):
 
