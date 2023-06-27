@@ -17,7 +17,7 @@
 - [plover-vim tutor](https://github.com/Josiah-tan/plover-vim-tutor) speedrun [video](https://www.youtube.com/watch?v=8-oDPhmpN9g)
 - forward and reverse single word search [link](https://github.com/openstenoproject/plover/discussions/1350#discussioncomment-4508500)
 
-# Mirabai
+## Mirabai
 
 - plover with vim for captioning [video](https://www.youtube.com/watch?v=MuVUGKBOp9Q)
 
