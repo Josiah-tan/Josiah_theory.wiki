@@ -404,13 +404,21 @@ TODO
 
 ## `-FB` → `-V`
 
-brevity breast
-life live
+- helps with conflicts sometimes
+
+|                       |                     |
+|-----------------------|---------------------|
+| `HRAOEUFB` → `live`   | `HRAOEUF` → `life`  |
+| `PWREFBT` → `brevity` | `PWREFT` → `breast` |
+
 
 ## `-RB` → `-shun`
 
-emotional emotionally
-international internationally internationally
+- usually `-RB` → `sh` but it can be `-shun` sometimes
+
+|-----------------------------|-------------------------------|
+| `SKPHOERBL` → `emotional`   | `SKPHO*ERBLD` → `emotionally` |
+| `SPWERBL` → `international` | `SPW*ERBLD` → `intentionally` |
 
 # [*BLT](https://github.com/hftf/roirpt) concepts
 
