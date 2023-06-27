@@ -136,7 +136,7 @@ plaid
 ## `-FRPL` → `mm`
 |                        |                           |                         |
 |------------------------|---------------------------|-------------------------|
-| HOEFRPLD` → `homemade` | `HO*EFRPLD` → `home made` | `^TPEUFRPL` → `optimum` | `
+| `HOEFRPLD` → `homemade` | `HO*EFRPLD` → `home made` | `^TPEUFRPL` → `optimum` | `
 
 ## `-FRL` → `ml`
 
