@@ -549,9 +549,9 @@ TODO (highly experimental)
 
 ## `*Z` → `his` `-Z` → `has` (Josiah)
 
-- Philadelphia uses `-Z` → `his` (very conflict prone)
+- Philadelphia uses `-Z` → `his`, very conflict prone because -Z used for pluralising
 
-|                               |                           |
+|                               |                           |                            |                           |
 |-------------------------------|---------------------------|----------------------------|---------------------------|
 | `HOUS` → `how is`             | `HO*US` → `how's`         | `TP*Z` → `if his`          | `TK*Z` → `did his`        |
 | `HOUZ` → `house`              | `HO*UZ` → `how his`       | `WOUF` → `would have`      | `WO*Z` → `would his`      |
