@@ -351,7 +351,7 @@ plaid
 
 ### `-PBLGS` → `-jshun`
 
-- advanced steno moment 001 [source](https://www.youtube.com/watch?v=g8eoSeAeY2U)
+- advanced steno moment 001 [(source)](https://www.youtube.com/watch?v=g8eoSeAeY2U)
 
 |                        |                                  |
 |------------------------|----------------------------------|
@@ -366,7 +366,7 @@ plaid
 
 ### `*RBG` → `your`
 
-- advanced steno moment 003 [source](https://www.youtube.com/watch?v=K3p_EdApEXY)
+- advanced steno moment 003 [(source)](https://www.youtube.com/watch?v=K3p_EdApEXY)
 
 |                         |                             |                               |
 |-------------------------|-----------------------------|-------------------------------|
@@ -375,7 +375,7 @@ plaid
 
 ### `-RPG` → `these` and `-FBL` → `those`
 
-- advanced steno moment 004 [source](https://youtu.be/MAKOWXLQIks?t=96)
+- advanced steno moment 004 [(source)](https://youtu.be/MAKOWXLQIks?t=96)
 
 |                                |                                |
 |--------------------------------|--------------------------------|
@@ -653,7 +653,7 @@ TODO
 | `TPAEFBG` → `fantastic`           | `STPA*PBG` → `fantastic`     | `^TPEFBG` → `euphemistic`       |
 | `KWRAOUF/PHEUFBG` → `euphemistic` |                              |                                 |
 
-# Philadelphia Clinic Reporting Ideas ([source](https://www.dropbox.com/s/fa7fch2eocubrde/Philadelphia%20Clinic.pdf?dl=0))
+# Philadelphia Clinic Reporting Ideas ([(source)](https://www.dropbox.com/s/fa7fch2eocubrde/Philadelphia%20Clinic.pdf?dl=0))
 
 ### Right Hand Phrase Enders
 
@@ -680,9 +680,9 @@ TODO
 
 # Realtime/Realwrite (RT/RW) Concepts
 
-## Right-hand Side Fingerspelling [source](https://discord.com/channels/136953735426473984/136953809409802240/934664939489095740)
+## Right-hand Side Fingerspelling [(source)](https://discord.com/channels/136953735426473984/136953809409802240/934664939489095740)
 
-- The ideas were originally used for differentiating homophones in RT/RW [source](https://discord.com/channels/136953735426473984/136953809409802240/934668605805690941)
+- The ideas were originally used for differentiating homophones in RT/RW [(source)](https://discord.com/channels/136953735426473984/136953809409802240/934668605805690941)
 - currently used for coding in plover-vim (easymotion)
 
 ### `-SZ` → `c` (RT/RW)
