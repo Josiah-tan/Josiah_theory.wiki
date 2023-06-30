@@ -729,6 +729,13 @@ TODO
 |-----------------|
 | `KWR-RB` → `ya` |
 
+### `-LGTS` → `q` ([Abby](https://discord.com/channels/136953735426473984/136953809409802240/934665130556407858))
+
+|-------------------------|------------------------------|--------------------|
+| `TKPW*ELGTS` → `geq`    | `TKPWELGTS` → `get that`     | `SKWR-LGTS` → `jq` |
+| `KWAURLGTS` → `conquer` | `KWAURLGTSDZ` → `conquering` |                    |
+
+
 ## Left-Hand Side Fingerspelling [source](https://discord.com/channels/136953735426473984/136953809409802240/934666013503537152)
 
 ### `SK` → `E`
