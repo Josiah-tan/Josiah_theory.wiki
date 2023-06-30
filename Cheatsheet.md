@@ -506,12 +506,14 @@ TODO
 
 ## `^STKPW` → `ng-` (*BLT)
 
-|--------------------------------|----------------------------|----------------------------|
-| `^STKPW-L` → `angle`           | `^STKPWER` → `anger`       | `^STKPWREU` → `angry`      |
-| `^STKPWRAOEPBT` → `ingredient` | `^STKPWHRAPBD` → `England` | `^STKPWAEUPBLG` → `engage` |
+ |                                |                            |                            |
+ |--------------------------------|----------------------------|----------------------------|
+ | `^STKPW-L` → `angle`           | `^STKPWER` → `anger`       | `^STKPWREU` → `angry`      |
+ | `^STKPWRAOEPBT` → `ingredient` | `^STKPWHRAPBD` → `England` | `^STKPWAEUPBLG` → `engage` |
 
 ## `^TKP` → `nk-` (*BLT)
 
+|                             |                          |                           |
 |-----------------------------|--------------------------|---------------------------|
 | `^TKPOURPBLG` → `encourage` | `^TKPOPL` → `income`     | `^TKPREBGT` → `incorrect` |
 | `^TKPRAOES` → `increase`    | `^TKPHRAOUD` → `include` |                           |
@@ -520,6 +522,7 @@ TODO
 
 <!-- ## `TPW` or `STW` → `Vnf-` -->
 
+|                         |                          |                             |
 |-------------------------|--------------------------|-----------------------------|
 | `TPWAPBT` → `infant`    | `TPWEUPBT` → `infinite`  | `TPWOFRPLT` → `enforcement` |
 | `TPWEBGS` → `infection` | `TPWERPBS` → `inference` | `TPWHRAOUPBS` → `influence` |
@@ -531,6 +534,7 @@ TODO
 - maybe `STPHR`?
 - most likely sticking with *BLT's method
 
+|                           |                                |                       |
 |---------------------------|--------------------------------|-----------------------|
 | `TPWHEU` → `envy`         | `TPWHAOEURPLT` → `environment` | `TPWHALD` → `invalid` |
 | `TPWHEPBGS` → `invention` | `TPWHOEFPLT` → `involvement`   |                       |
