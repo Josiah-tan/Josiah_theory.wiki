@@ -717,7 +717,7 @@ TODO
 
 # [Abby](https://discord.com/channels/136953735426473984/136953809409802240/934668605805690941) Concepts
 
-## Right-Hand Side Fingerspelling [source](https://discord.com/channels/136953735426473984/136953809409802240/934668058138656768)
+## Right-Hand Side Fingerspelling [(source)](https://discord.com/channels/136953735426473984/136953809409802240/934668058138656768)
 
 ### `-GS` → `o` (Abby)
 
@@ -737,7 +737,7 @@ TODO
 | `KWAURLGTS` → `conquer` | `KWAURLGTSDZ` → `conquering` |                    |
 
 
-## Left-Hand Side Fingerspelling [source](https://discord.com/channels/136953735426473984/136953809409802240/934666013503537152)
+## Left-Hand Side Fingerspelling [(source)](https://discord.com/channels/136953735426473984/136953809409802240/934666013503537152)
 
 ### `SK` → `E`
 
