@@ -709,11 +709,13 @@ TODO
 
 ### `-FPL` → `y` (RT/RW)
 
-|                    |                   |                  |
-|--------------------|-------------------|------------------|
-| `P-FPL` → `py`     | `PAOEU` → `pi`    | `PAO*EU` → `pie` |
-| `HAFRPL` → `Harry` | `HAOER` → `here`  | `HAER` → `hear`  |
-| `HA*ER` → `hare`   | `HA*EUR` → `heir` |                  |
+|                     |                   |                      |
+|---------------------|-------------------|----------------------|
+| `P-FPL` → `py`      | `PAOEU` → `pi`    | `PAO*EU` → `pie`     |
+| `HAFRPL` → `Harry`  | `HAOER` → `here`  | `HAER` → `hear`      |
+| `HA*ER` → `hare`    | `HA*EUR` → `heir` |                      |
+| `SKWRO*E` → `Joe`   | `SKWROE` → `Jo`   | `SKWROEFPL` → `Joey` |
+| `SKWRO*ED` → `Joey` |                   |                      |
 
 # [Abby](https://discord.com/channels/136953735426473984/136953809409802240/934668605805690941) Concepts
 
