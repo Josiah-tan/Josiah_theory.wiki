@@ -597,13 +597,13 @@ TODO
 
 ### `^KPH` → `exh-` (Josiah)
 
-|                       |                        |
+|                       |                        |                           |
 |-----------------------|------------------------|---------------------------|
 | `^KPHAEUL` → `exhale` | `^KPHAOEUT` → `excite` | `^KPHAEUPBG` → `exchange` |
 
 ### `^KP` → `exk-` (Josiah)
 
-|                      |
+|                      |                          |                       |
 |----------------------|--------------------------|-----------------------|
 | `^KPAOUS` → `excuse` | `^KPAOUGS` → `execution` | `^KPAFT` → `excavate` |
 
