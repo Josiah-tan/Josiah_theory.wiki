@@ -32,7 +32,14 @@
 
 ## Recommended:
 
+### Theory
+- Jeff phrasing [dictionary](https://github.com/jthlim/jeff-phrasing) `SWRAFGTD` → `I could have gone to`
+
+### Plugins
+
 - preinitial schwa [plugin](https://github.com/sammdot/plover-stenotype-extended) and [discord](https://discord.com/channels/136953735426473984/1063316449336250408). E.g. `^HREBGS` → `Alex`, `^PREUBGT` → `apricot`, `^HREUS` → `Alice` `^RAEU` → `array`
+- clippy [plugin](https://github.com/Josiah-tan/plover_clippy_2), only suggestions to save strokes, no clutter
+- tapey-tape [plugin](https://github.com/rabbitgrowth/plover-tapey-tape) like strokes, translations and clip style suggestions to save strokes
 
 # Brief History
 
