@@ -701,7 +701,7 @@ TODO
 | `A*PZ` → `ah`       | `O*PZ` → `oh`     | `KWRA*PZ` → `yah`      |
 | `^H*UPZ` → `uh huh` | `SHOPZ` → `shops` | `^HO*PZ` → `uh oh`     |
 
-### `-FRP` → `W` (RT/RW)
+### `-FRP` → `w` (RT/RW)
 
 |                       |                        |
 |-----------------------|------------------------|
