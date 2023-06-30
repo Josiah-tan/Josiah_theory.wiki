@@ -483,6 +483,8 @@ TODO
 
 # [*BLT](https://github.com/hftf/roirpt) concepts
 
+## Random Stuff
+
 ### `STKPW` → `integ` (*BLT)
 
 |                            |                                |                                   |
@@ -491,34 +493,69 @@ TODO
 | `STKPWRAL` → `integral`    | `STKPWREUT` → `integrity`      | `STKPWRAEURT` → `integrator`      |
 | `STKPWRABL` → `integrable` | `STKPWRA*EUT` → `disintegrate` | `STKPWRA*EUGS` → `disintegration` |
 
-## `WR` → `rev` (*BLT)
+### `WR` → `rev` (*BLT)
 
 |                      |                        |                         |                        |
 |----------------------|------------------------|-------------------------|------------------------|
 | `WRAOEUS` → `revise` | `WREUFGS` → `revision` | `WRAOEUFG` → `revising` | `WRAOEUFD` → `revised` |
 
-## `^STKP` → `nj-` (*BLT)
 
-|                        |                      |
+### `^TW` → `activ` (*BLT)
+
+|                          |                           |                           |
+|--------------------------|---------------------------|---------------------------|
+| `^TW` → `active`         | `^TWAEUT` → `activate`    | `^TWAEUGS` → `activation` |
+| `^TWHREU` → `actively`   | `^TWAEUTD` → `activated`  | `^TWEUT` → `activity`     |
+| `^TWAEUTS` → `activates` | `^TWAEUGT` → `activating` | `^KWHAEUT` → `actuate`    |
+
+### `^TWOE` → `auto` (Josiah)
+
+- *BLT uses `^TPWH` → `autom` which is perfectly fine
+
+|                                |                           |
+|--------------------------------|---------------------------|----------------------------|
+| `^TWOEPLT` → `automate`        | `^TWOEFRPB` → `autonomy`  | `^TWOEFRPBT` → `automaton` |
+| `^TWOEPLGS` → `automation`     | `^TWOEFRBG` → `automatic` | `^TWOEPLTD` → `automated`  |
+| `^TWOEFRBLG` → `automatically` | `^TWOEPLTS` → `automates` | `^TWOEFG` → `autograph`    |
+| `^TOPL` → `atom`               | `^TOFRBG` → `atomic`      | `^TOPLS` → `atomise`       |
+| `^TWOE` → `auto`               | `^TWAU` → `{auto^}`       |                            |
+
+### `^TWHR` → `electr-` (Josiah)
+
+- *BLT uses ^TWR, but this conflicts with modified Jeff phrasing
+
+|                                       |                                   |                               |
+|---------------------------------------|-----------------------------------|-------------------------------|
+| `^TWHREUBG` → `electric`              | `^TWHREUFT` → `electricity`       | `^TWHREUGS` → `electrician`   |
+| `^TWHREUBLG` → `electrically`         | `^TWHR*EUBLG` → `electrical`      | `^TWHROPB` → `electron`       |
+| `^TWHRO*PBG` → `electronic`           | `^TWHROE` → `electro`             | `^TWHROEGT` → `electromagnet` |
+| `^TWHRO*EGT` → `electromagnetic`      | `^TWHROEFPL` → `electromagnetism` | `^TWHRAU` → `{electro^}`      |
+| `^TWHRAU/PHEGT` → `{electro^} magnet` |                                   |                               |
+
+## nasal `n-` (*BLT)
+
+### `^STKP` → `nj-` (*BLT)
+
+|                        |                      |                        |                              |
 |------------------------|----------------------|------------------------|------------------------------|
 | `^STKPEL` → `angel`    | `^STKPOEU` → `enjoy` | `^STKPEUPB` → `engine` | `^STKPAOERG` → `engineering` |
 | `^STKPEBGT` → `inject` |                      |                        |                              |
 
-## `^STKPW` → `ng-` (*BLT)
+### `^STKPW` → `ng-` (*BLT)
 
  |                                |                            |                            |
  |--------------------------------|----------------------------|----------------------------|
  | `^STKPW-L` → `angle`           | `^STKPWER` → `anger`       | `^STKPWREU` → `angry`      |
  | `^STKPWRAOEPBT` → `ingredient` | `^STKPWHRAPBD` → `England` | `^STKPWAEUPBLG` → `engage` |
 
-## `^TKP` → `nk-` (*BLT)
+### `^TKP` → `nk-` (*BLT)
 
 |                             |                          |                           |
 |-----------------------------|--------------------------|---------------------------|
 | `^TKPOURPBLG` → `encourage` | `^TKPOPL` → `income`     | `^TKPREBGT` → `incorrect` |
 | `^TKPRAOES` → `increase`    | `^TKPHRAOUD` → `include` |                           |
 
-## `TPW` → `nf` (*BLT)
+### `TPW` → `nf` (*BLT)
 
 <!-- ## `TPW` or `STW` → `Vnf-` -->
 
@@ -527,7 +564,7 @@ TODO
 | `TPWAPBT` → `infant`    | `TPWEUPBT` → `infinite`  | `TPWOFRPLT` → `enforcement` |
 | `TPWEBGS` → `infection` | `TPWERPBS` → `inference` | `TPWHRAOUPBS` → `influence` |
 
-## `TPWH` → `nv` (*BLT)
+### `TPWH` → `nv` (*BLT)
 
 <!-- ## `TPWH` or `STPHR` → `Vnv-` -->
 
@@ -539,6 +576,36 @@ TODO
 | `TPWHEU` → `envy`         | `TPWHAOEURPLT` → `environment` | `TPWHALD` → `invalid` |
 | `TPWHEPBGS` → `invention` | `TPWHOEFPLT` → `involvement`   |                       |
 
+## `ex-` (*BLT)
+
+- *BLT is the original creator, and his ones are slightly different
+
+### `^KP` → `ext-` (Josiah)
+
+- *BLT uses `^ST` which is fine
+- I just prefer using it for `^ST` → `est-`. e.g. `^STEUPLT` → `estimate`
+
+|                      |                      |
+|----------------------|----------------------|
+| `^KPEPBT` → `extent` | `^KPEPBD` → `extend` |
+
+### `^SKP-` → `exp-` (Josiah)
+
+|                       |                         |
+|-----------------------|-------------------------|
+| `^SKPEPBD` → `expend` | `^SKPHROED` → `explode` |
+
+### `^KPH` → `exh-` (Josiah)
+
+|                       |                        |
+|-----------------------|------------------------|---------------------------|
+| `^KPHAEUL` → `exhale` | `^KPHAOEUT` → `excite` | `^KPHAEUPBG` → `exchange` |
+
+### `^KP` → `exk-` (Josiah)
+
+|                      |
+|----------------------|--------------------------|-----------------------|
+| `^KPAOUS` → `excuse` | `^KPAOUGS` → `execution` | `^KPAFT` → `excavate` |
 
 # [Donna Urlaub](https://urlaubbowen.com/employees/donna-urlaub/) Concepts
 
