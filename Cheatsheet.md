@@ -694,7 +694,7 @@ TODO
 
 ### `-FD`, `-PZ`, `*PZ` → `h` (RT/RW, Kaoffie, Josiah)
 
-- `-FD` is somewhat conflict prone `PHAFD` → `manifested`/`mah`
+- `-FD` is somewhat conflict prone, e.g. `PHAFD` → `manifested`/`mah`
 
 |                     |                   |                        |
 |---------------------|-------------------|------------------------|
