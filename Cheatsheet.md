@@ -485,6 +485,22 @@ TODO
 
 ## Random Stuff
 
+### `^SHRE` → `let us` ([*BLT](https://discord.com/channels/136953735426473984/136953809409802240/1084916964398485598))
+
+- Jeff ender strategy
+
+|                                |                               |                           |
+|--------------------------------|-------------------------------|---------------------------|
+| `^SHRERPL` → `let us remember` | `^SHRERL` → `let us recall`   | `^SHRES` → `let us see`   |
+| `^SHREF` → `let us have`       | `^SHRERBT` → `let us take`    | `^SHRELZ` → `let us live` |
+
+- `^SHR*E` or `^SHRAE` → `let's` (Josiah) 
+
+|                             |                               |                           |
+|-----------------------------|-------------------------------|---------------------------|
+| `^SHR*ELGZ` → `let's leave` | `^SHR*EPBLG` → `let's find`   | `^SHR*ELT` → `let's feel` |
+| `^SHR*EB` → `let's be`      | `^SHR*ERPBG` → `let's become` | `^SHR*EBS` → `let's say`  |
+
 ### `STKPW` → `integ` (*BLT)
 
 |                            |                                |                                   |
