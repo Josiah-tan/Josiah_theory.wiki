@@ -329,7 +329,7 @@ plaid
 - Magnum was created by the fastest stenographer in the world, [Mark Kislingbury](https://www.youtube.com/watch?v=nETlhthG22Q).
 - Magnum has awesome briefs that (mostly) don't conflict with plover, Lapwing etc. so Josiah theory adapts a lot of its ideas.
 
-## Random Rules
+## Random Guidelines
 
 ### `-DZ` → `{^ing}`
 
