@@ -33,13 +33,14 @@
 ## Recommended:
 
 ### Theory
+
 - Jeff phrasing [dictionary](https://github.com/jthlim/jeff-phrasing) `SWRAFGTD` → `I could have gone to`
 
 ### Plugins
 
 - preinitial schwa [plugin](https://github.com/sammdot/plover-stenotype-extended) and [discord](https://discord.com/channels/136953735426473984/1063316449336250408). E.g. `^HREBGS` → `Alex`, `^PREUBGT` → `apricot`, `^HREUS` → `Alice` `^RAEU` → `array`
 - clippy [plugin](https://github.com/Josiah-tan/plover_clippy_2), only suggestions to save strokes, no clutter
-- tapey-tape [plugin](https://github.com/rabbitgrowth/plover-tapey-tape) like strokes, translations and clip style suggestions to save strokes
+- tapey-tape [plugin](https://github.com/rabbitgrowth/plover-tapey-tape) strokes + translations and clippy style suggestions to save strokes
 
 # Brief History
 
@@ -66,3 +67,9 @@
 - Magnum: brief heavy, lots of phrases
 - Phoenix: very consistent, not much emphasis on briefs, emphasis on writing out
 - StenEd: similar to plover?
+
+# Notable repositories
+
+- [Stan](https://github.com/stanographer/steno-dictionaries) (stanographer), magnum style dictionary
+- [Paul](https://github.com/paulfioravanti) platinum user, vim snippets, coder
+- [*BLT](https://github.com/hftf/roirpt) preinitial schwa user
