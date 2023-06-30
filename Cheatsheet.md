@@ -210,11 +210,11 @@ plaid
 
 - local (Josiah):
 
-|                             |                              |                            |
-|-----------------------------|------------------------------|----------------------------|
-| `KHRAL` → `local`           | `KHRA*LD` → `locally`        | `KHRALS` → `localise`      |
-| `KHRALDZ` → `localised`     | `KHRALGZ` → `localising`     | `KHRALGS` → `localisation` |
-| `KHRALZ` → `locals`         |                              |                            |
+|                         |                          |                            |
+|-------------------------|--------------------------|----------------------------|
+| `KHRAL` → `local`       | `KHRA*LD` → `locally`    | `KHRALS` → `localise`      |
+| `KHRALDZ` → `localised` | `KHRALGZ` → `localising` | `KHRALGS` → `localisation` |
+| `KHRALZ` → `locals`     | `KHRALT` → `locality     |                            |
 
 - module (Josiah):
 
