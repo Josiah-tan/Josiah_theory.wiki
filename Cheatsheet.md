@@ -493,25 +493,48 @@ TODO
 
 ## `WR` → `rev` (*BLT)
 
-TODO
+|                      |                        |                         |                        |
+|----------------------|------------------------|-------------------------|------------------------|
+| `WRAOEUS` → `revise` | `WREUFGS` → `revision` | `WRAOEUFG` → `revising` | `WRAOEUFD` → `revised` |
 
-## `^STKP` → `Vnj-` (*BLT)
+## `^STKP` → `nj-` (*BLT)
 
-TODO
-angel
+|                        |                      |
+|------------------------|----------------------|------------------------|------------------------------|
+| `^STKPEL` → `angel`    | `^STKPOEU` → `enjoy` | `^STKPEUPB` → `engine` | `^STKPAOERG` → `engineering` |
+| `^STKPEBGT` → `inject` |                      |                        |                              |
 
-## `^STKPW` → `Vng-` (*BLT)
+## `^STKPW` → `ng-` (*BLT)
 
-TODO
-`^STKPWAEUPBLG` → `engage`
+|--------------------------------|----------------------------|----------------------------|
+| `^STKPW-L` → `angle`           | `^STKPWER` → `anger`       | `^STKPWREU` → `angry`      |
+| `^STKPWRAOEPBT` → `ingredient` | `^STKPWHRAPBD` → `England` | `^STKPWAEUPBLG` → `engage` |
 
-## `TPW` or `STW` → `Vnf-`
+## `^TKP` → `nk-` (*BLT)
 
-TODO (highly experimental)
+|-----------------------------|--------------------------|---------------------------|
+| `^TKPOURPBLG` → `encourage` | `^TKPOPL` → `income`     | `^TKPREBGT` → `incorrect` |
+| `^TKPRAOES` → `increase`    | `^TKPHRAOUD` → `include` |                           |
 
-## `TPWH` or `STPHR` → `Vnv-`
+## `TPW` → `nf` (*BLT)
 
-TODO (highly experimental)
+<!-- ## `TPW` or `STW` → `Vnf-` -->
+
+|-------------------------|--------------------------|-----------------------------|
+| `TPWAPBT` → `infant`    | `TPWEUPBT` → `infinite`  | `TPWOFRPLT` → `enforcement` |
+| `TPWEBGS` → `infection` | `TPWERPBS` → `inference` | `TPWHRAOUPBS` → `influence` |
+
+## `TPWH` → `nv` (*BLT)
+
+<!-- ## `TPWH` or `STPHR` → `Vnv-` -->
+
+- maybe `STPHR`?
+- most likely sticking with *BLT's method
+
+|---------------------------|--------------------------------|-----------------------|
+| `TPWHEU` → `envy`         | `TPWHAOEURPLT` → `environment` | `TPWHALD` → `invalid` |
+| `TPWHEPBGS` → `invention` | `TPWHOEFPLT` → `involvement`   |                       |
+
 
 # [Donna Urlaub](https://urlaubbowen.com/employees/donna-urlaub/) Concepts
 

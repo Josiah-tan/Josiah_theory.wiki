@@ -22,12 +22,12 @@
 
 # Deliverables
 
-- briefs, guidelines, phrases
+- briefs, guidelines, Magnum + Jeff like phrases
 
 # Prerequisites
 ## Mandatory:
 
-- understanding of at least one theory e.g. plover, Lapwing, magnum, phoenix, platinum etc.
+- Understanding of at least one theory e.g. plover, Lapwing, magnum, phoenix, platinum etc.
 - A base dictionary (Josiah theory cannot completely replace your theory, yet)
 
 ## Recommended:
@@ -53,7 +53,7 @@
 
 # Other Theories
 
-- Other than Josiah theory there are a bunch of other theories
+- There are a bunch of other theories
 
 ## Free
 
