@@ -677,3 +677,90 @@ TODO
 | `WHAZ` → `what has`           | `WHA*Z` → `what his`      | `SELZ` → `sells`           | `S*ELZ` → `sell his`      |
 | `KH-Z` → `which has`          | `KH*Z` → `which his`      | `PWAOEUZ` → `buys`         | `PWAO*EUZ` → `buy his`    |
 | `WRAOEUTS` → `writes`         | `WRAO*EUTS` → `write his` | `TKPWEUFBZ` → `gives`      | `TKPW*EUFBZ` → `give his` |
+
+# Realtime/Realwrite (RT/RW) Concepts
+
+## Right-hand Side Fingerspelling [source](https://discord.com/channels/136953735426473984/136953809409802240/934664939489095740)
+
+- The ideas were originally used for differentiating homophones in RT/RW [source](https://discord.com/channels/136953735426473984/136953809409802240/934668605805690941)
+- currently used for coding in plover-vim (easymotion)
+
+### `-SZ` → `c` (RT/RW)
+
+|                        |                    |                    |
+|------------------------|--------------------|--------------------|
+| `STKPWEUPBG` → `zing`  | `SEUPBG` → `sing`  | `S*EUPBG` → `sink` |
+| `STKPWEUPBSZ` → `zinc` | `SEUPBSZ` → `sync` |                    |
+
+### `-FD`, `-PZ`, `*PZ` → `h` (RT/RW, Kaoffie, Josiah)
+
+- `-FD` is somewhat conflict prone `PHAFD` → `manifested`/`mah`
+
+|                     |                   |                        |
+|---------------------|-------------------|------------------------|
+| `A*PZ` → `ah`       | `O*PZ` → `oh`     | `KWRA*PZ` → `yah`      |
+| `^H*UPZ` → `uh huh` | `SHOPZ` → `shops` | `^HO*PZ` → `uh oh`     |
+
+### `-FRP` → `W` (RT/RW)
+
+|                       |                        |
+|-----------------------|------------------------|
+| `R*T/R*FRP` → `RT/RW` | `HOUFRPL` → `how well` |
+
+### `-FPL` → `y` (RT/RW)
+
+|                    |                   |                  |
+|--------------------|-------------------|------------------|
+| `P-FPL` → `py`     | `PAOEU` → `pi`    | `PAO*EU` → `pie` |
+| `HAFRPL` → `Harry` | `HAOER` → `here`  | `HAER` → `hear`  |
+| `HA*ER` → `hare`   | `HA*EUR` → `heir` |                  |
+
+# [Abby](https://discord.com/channels/136953735426473984/136953809409802240/934668605805690941) concepts
+
+## Right-Hand Side Fingerspelling [source](https://discord.com/channels/136953735426473984/136953809409802240/934668058138656768)
+
+### `-GS` → `o` (Abby)
+
+- nothing yet
+
+### `-RB` → `a` (Abby)
+
+|                 |
+|-----------------|
+| `KWR-RB` → `ya` |
+
+## Left-Hand Side Fingerspelling [source](https://discord.com/channels/136953735426473984/136953809409802240/934666013503537152)
+
+### `SK` → `E`
+
+- was using this pre-preinitial schwa days
+
+|                        |                       |                     |
+|------------------------|-----------------------|---------------------|
+| `SKHREUPS` → `ellipse` | `SKHREFPB` → `eleven` | `HREFPB` → `lessen` |
+| `^HREUPS` → `ellipse`  | `^HREFPB` → `eleven`  |                     |
+
+### `SKW` → `I`
+
+|                         |                          |                           |
+|-------------------------|--------------------------|---------------------------|
+| `^HRAOUGS` → `allusion` | `^HRAO*UGS` → `illusion` | `SKWHRAOUGS` → `illusion` |
+
+### `WR` → `U`
+
+|                  |                   |                 |                        |
+|------------------|-------------------|-----------------|------------------------|
+| `WR-FB` → `UV`   | `WRA*RT` → `UART` | `WR-PD` → `udp` | `WR*PD` → `UDP`        |
+| `WR-FRB` → `USA` | `WR*FB` → `usb`   | `WR*BG` → `UK`  | `WR-BGS` → `where can` |
+
+# Kaoffie concepts
+
+## Phrase Starter
+
+### `P` → `by` (Kaoffie)
+
+|                     |                      |                      |
+|---------------------|----------------------|----------------------|
+| `P*RBG` → `by your` | `P-LGTS` → `by that` | `P-BLS` → `by their` |
+
+
