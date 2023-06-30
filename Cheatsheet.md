@@ -653,7 +653,7 @@ TODO
 | `TPAEFBG` → `fantastic`           | `STPA*PBG` → `fantastic`     | `^TPEFBG` → `euphemistic`       |
 | `KWRAOUF/PHEUFBG` → `euphemistic` |                              |                                 |
 
-# Philadelphia Clinic Reporting Ideas
+# Philadelphia Clinic Reporting Ideas ([source](https://www.dropbox.com/s/fa7fch2eocubrde/Philadelphia%20Clinic.pdf?dl=0))
 
 ### Right Hand Phrase Enders
 
