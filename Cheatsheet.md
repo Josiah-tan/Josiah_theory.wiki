@@ -512,7 +512,7 @@ TODO
 
 - *BLT uses `^TPWH` → `autom` which is perfectly fine
 
-|                                |                           |
+|                                |                           |                            |
 |--------------------------------|---------------------------|----------------------------|
 | `^TWOEPLT` → `automate`        | `^TWOEFRPB` → `autonomy`  | `^TWOEFRPBT` → `automaton` |
 | `^TWOEPLGS` → `automation`     | `^TWOEFRBG` → `automatic` | `^TWOEPLTD` → `automated`  |
