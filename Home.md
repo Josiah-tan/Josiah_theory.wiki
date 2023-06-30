@@ -18,11 +18,12 @@
 
 # Goals
 
-- Consistency, shortness, speed, generalisability, extensibility
+- Consistency, shortness, speed, generalisability, extensibility, theory unification
 
 # Deliverables
 
-- briefs, guidelines, Magnum + Jeff like phrases
+- briefs, guidelines
+- some unification of Magnum and Jeff enders
 
 # Prerequisites
 ## Mandatory:
