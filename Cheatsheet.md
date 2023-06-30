@@ -17,7 +17,7 @@
 - asterisk longest option.
 - asterisk second stroke to differentiate between compound word.
 - asterisk change order with`^` → `a` (experimental)
-- If all else fails, the more plosive one gets the asterisk (literally made this up - highly experimental)
+- If all else fails, the more plosive one gets the asterisk (literally made this up - highly experimental), or use a alphabetical order approach (`^TKEUGS` → `addition`, `^TK*EUGS` → `edition`) (I kind of like this idea)
 - Try not to asterisk by word frequency (plover and magnum do this).
 
 
