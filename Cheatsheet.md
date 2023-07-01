@@ -161,18 +161,18 @@
 |-------------------|---------------------|
 | `S*UFRB` → `surf` | `TPH*EFRB` → `nerf` |
 
-## `-FRPB` → `rch`, `nch` or `mn`
+## `-FRPB` → `rch`, `nch` or `mn` (Kaoffie)
 
 |                     |                      |                         |
 |---------------------|----------------------|-------------------------|
 | `HRUFRPB` → `lurch` | `HR*UFRPB` → `lunch` | `HRAFRPBT` → `laminate` |
 
-## `-FRPL` → `mm`
+## `-FRPL` → `mm` (Kaoffie)
 |                        |                           |                         |
 |------------------------|---------------------------|-------------------------|
 | `HOEFRPLD` → `homemade` | `HO*EFRPLD` → `home made` | `^TPEUFRPL` → `optimum` | `
 
-## `-FRL` → `ml`
+## `-FRL` → `ml` (Kaoffie)
 
 |                        |                        |
 |------------------------|------------------------|
