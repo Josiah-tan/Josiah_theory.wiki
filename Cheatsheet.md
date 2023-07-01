@@ -11,15 +11,14 @@
 
 ## Asterisk Handling
 
-- do it in this order (order is highly experimental):
-- asterisk for capitalisation.
-- asterisk for contraction.
-- asterisk longest option.
-- asterisk second stroke to differentiate between compound word.
-- asterisk change order with`^` → `a` (experimental)
-- If all else fails, the more plosive one gets the asterisk (literally made this up - highly experimental), or use a alphabetical order approach (`^TKEUGS` → `addition`, `^TK*EUGS` → `edition`) (I kind of like this idea)
-- Try not to asterisk by word frequency (plover and magnum do this).
-
+- Do it in this order (order is somewhat experimental):
+- Asterisk for capitalisation, e.g. `SKWROB` → `job` `SKWRO*B` → `Job`
+- Asterisk for contraction, e.g. `URT` → `you are the` `*URT` → `you're the`
+- Asterisk longest option, e.g. `ABGS` → `axe` `A*BGS` → `action`
+- Asterisk second stroke to differentiate between compound word, e.g. `SPAEUS/SHEUP` → `space ship` `SPAEUS/SH*EUP` → `spaceship`)
+- Asterisk change order `^` → `a`, e.g. `^TKO` → `ado` `^TKO*` → `do a`
+- Alphabetical order approach, e.g. `^TKEUGS` → `addition`, `^TK*EUGS` → `edition`)
+- Asterisk by word frequency is highly `unrecommended` because it requires more unnecessary memorisation in my opinion (plover and magnum do this). 
 
 ### Capitalisation
 
@@ -55,17 +54,27 @@
 | `WORLD/WAOEUD` → `world wide` | `WORLD/WAO*EUD` → `worldwide` |
 
 
-<!-- ### `*^` → `a` change order -->
-<!---->
-<!-- |                         |                        | -->
-<!-- |-------------------------|------------------------| -->
-<!-- | -->
-<!-- | -->
+### Alphabetical Order
 
-TODO
-`PARPT` → `participant` `PA*RPT` → `participate`
-played
-plaid
+- last resort, because requires memorisation, but relatively rare
+
+|                         |                          |
+|-------------------------|--------------------------|
+| `PARPT` → `participant` | `PA*RPT` → `participate` |
+
+
+### `-Z` → `s`, plural (Josiah)
+
+|                          |                       |
+|--------------------------|-----------------------|
+| `AOEUS` → `ice`          | `AOEUZ` → `eyes`      |
+| `PULS` → `pulse`         | `PULZ` → `pulls`      |
+| `WUPBS` → `once`         | `WUPBZ` → `ones`      |
+| `SEUPBS` → `since`       | `SEUPBZ` → `sins`     |
+| `SAOES` → `cease`        | `SAOEZ` → `sees`      |
+| `TKAOEUS` → `dice`       | `TKAOEUZ` → `dies`    |
+| `HR*EUPBGS` → `linguist` | `HR*EUPBGZ` → `links` |
+| `TPHOES` → `nose`        | `TPHOEZ` → `knows`    |
 
 ### `AE` → `'s` (gfixler & Josiah)
 
@@ -74,6 +83,23 @@ plaid
 | `WRAET` → `where's it`  | `WR-TS` → `where is it` |
 | `KWRA*ET` → `why's the` | `KWR*FT` → `why is the` |
 | `WHAET` → `what's it`   | `WHAEFT` → `what is it` |
+
+### `*LD` → `dl`, `*LT` → `tl` (Josiah)
+
+- `*LD` → `dl`
+
+|                      |                     |                     |                      |
+|----------------------|---------------------|---------------------|----------------------|
+| `PH*EULD` → `middle` | `PHEULD` → `milled` | `TPEULD` → `filled` | `TP*EULD` → `fiddle` |
+| `PH*ELD` → `meddle`  | `PHELD` → `meld`    | `PHOELD` → `mold`   | `PHO*ELD` → `modal`  |
+| `TKPHEL` → `model`   | `TKPHAL` → `medal`  | `TKPHAEL` → `medal` |                      |
+
+- `*LT` → `tl`
+
+|---------------------|--------------------|---------------------|-----------------------|
+| `PH*ELT` → `metal`  | `PHELT` → `melt`   | `P*ELT` → `petal`   | `PELT` → `pelt`       |
+| `PWA*LT` → `battle` | `PWALT` → `ballot` | `SOELT` → `so late` | `SO*ELT` → `societal` |
+
 
 ## `*R` or `R*` → `re-`
 
