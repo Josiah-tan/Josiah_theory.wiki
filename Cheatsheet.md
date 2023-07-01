@@ -97,6 +97,7 @@
 
 - `*LT` → `tl`
 
+|                     |                    |                     |                       |
 |---------------------|--------------------|---------------------|-----------------------|
 | `PH*ELT` → `metal`  | `PHELT` → `melt`   | `P*ELT` → `petal`   | `PELT` → `pelt`       |
 | `PWA*LT` → `battle` | `PWALT` → `ballot` | `SOELT` → `so late` | `SO*ELT` → `societal` |
