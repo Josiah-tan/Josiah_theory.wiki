@@ -14,10 +14,11 @@
 - Do it in this order (order is somewhat experimental):
 - Asterisk for capitalisation, e.g. `SKWROB` → `job` `SKWRO*B` → `Job`
 - Asterisk for contraction, e.g. `URT` → `you are the` `*URT` → `you're the`
-- Asterisk longest option, e.g. `ABGS` → `axe` `A*BGS` → `action`
 - Asterisk second stroke to differentiate between compound word, e.g. `SPAEUS/SHEUP` → `space ship` `SPAEUS/SH*EUP` → `spaceship`)
-- Asterisk change order `^` → `a`, e.g. `^TKO` → `ado` `^TKO*` → `do a`
-- Alphabetical order approach, e.g. `^TKEUGS` → `addition`, `^TK*EUGS` → `edition`)
+- preschwa starter order: a, e, i, o, u, e.g. `^TKEUGS` → `addition`, `^TK*EUGS` → `edition`)
+- Asterisk longest option, e.g. `TKPHAET` → `mediate`, `TKPHA*ET` → `meditate`
+- Asterisk change order `^` → `a`, e.g. `^TKO` → `ado`, `^TKO*` → `do a`
+- Alphabetical order approach, e.g. `PARPT` → `participa**n**t` `PA*RPT` → `participa**t**e`
 - Asterisk by word frequency is highly `unrecommended` because it requires more unnecessary memorisation in my opinion (plover and magnum do this). 
 
 ### Capitalisation
