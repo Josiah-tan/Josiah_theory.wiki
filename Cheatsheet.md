@@ -313,6 +313,13 @@
 | `^WR-F` → `overview` | `^WR*LG` → `overlook`   |
 | `^WR-L` → `overlay`  | `^WR-FRL` → `overwhelm` |
 
+## `^STAOEUD` → `outside` `^STPHAOEUD` → `inside` (Josiah)
+
+|-------------------------------------|------------------------------------|------------------------------------|
+| `^STAOEUFD` → `outside of`          | `^STAO*EUFTD` → `outside of the`   | `^STAOEUFTD` → `outside of it`     |
+| `^STAOEULGTS` → `outside that`      | `^STAOEUFLGTS` → `outside of that` | `^STAOEUFBLS` → `outside of their` |
+| `^STAO*EUD` → `outside a`           | `^STPHAO*EUD` → `inside a`         | `^STPHAO*EUFPL` → `inside them`    |
+| `^STPHAO*EUFRBG` → `inside of your` | `^STPHAO*EURBG` → `inside your`    | `^STPHAOEUBLS` → `inside their`    |
 
 # Plover Concepts
 
