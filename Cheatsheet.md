@@ -513,6 +513,13 @@ TODO
 
 ## Random Stuff
 
+### `^TR` → `art` ([*BLT](https://discord.com/channels/136953735426473984/1063316449336250408/1087986594880966738))
+
+|                      |                          |                             |
+|----------------------|--------------------------|-----------------------------|
+| `^TREUFT` → `artist` | `^TREUFBGT` → `artifact` | `^TR*EUBLGT` → `articulate` |
+| `^TR-BGT` → `arctic` |                          |                             |
+
 ### `^SHRE` → `let us` ([*BLT](https://discord.com/channels/136953735426473984/136953809409802240/1084916964398485598))
 
 - Jeff ender strategy
@@ -544,7 +551,7 @@ TODO
 | `WRAOEUS` → `revise` | `WREUFGS` → `revision` | `WRAOEUFG` → `revising` | `WRAOEUFD` → `revised` |
 
 
-### `^TW` → `activ` (*BLT)
+### `^TW` → `activ-` (*BLT)
 
 |                          |                           |                           |
 |--------------------------|---------------------------|---------------------------|
@@ -552,7 +559,7 @@ TODO
 | `^TWHREU` → `actively`   | `^TWAEUTD` → `activated`  | `^TWEUT` → `activity`     |
 | `^TWAEUTS` → `activates` | `^TWAEUGT` → `activating` | `^KWHAEUT` → `actuate`    |
 
-### `^TWOE` → `auto` (Josiah)
+### `^TWOE` → `auto-` (Josiah)
 
 - *BLT uses `^TPWH` → `autom` which is perfectly fine
 
