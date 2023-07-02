@@ -809,3 +809,13 @@ TODO
 | `P*RBG` → `by your` | `P-LGTS` → `by that` | `P-BLS` → `by their` |
 
 
+# [Elizabeth grace] Concepts
+
+## Random Ideas
+
+### `AURB` → `rb` else `sh` [(Elizabeth)](https://discord.com/channels/136953735426473984/850891109140004864/1046954650038976513)
+
+|----------------------|---------------------|---------------------|
+| `KAURB` → `carb`     | `KARB` → `cash`     | `KAERB` → `cache`   |
+| `PWAURB` → `barb`    | `PWARB` → `bash`    | `PWAERB` → `banish` |
+| `PWA*URB` → `barber` | `PWA*RB` → `basher` |                     |
