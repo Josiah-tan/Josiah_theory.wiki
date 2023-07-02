@@ -307,6 +307,11 @@
 | `HRAOEURBGT` → `light,` | `HRAOEURBGTS` → `lights,` |
 | `SPEURBGT` → `spirit,`  | `SPEURBGTS` → `spirits,`  |
 
+## `^WR` → `over-` (Josiah)
+
+|----------------------|-------------------------|
+| `^WR-F` → `overview` | `^WR*LG` → `overlook`   |
+| `^WR-L` → `overlay`  | `^WR-FRL` → `overwhelm` |
 
 
 # Plover Concepts
