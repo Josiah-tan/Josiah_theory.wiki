@@ -59,8 +59,9 @@
 ## Free
 
 - Josiah: brief heavy, magnum-style phrases, sort of consistent, some engineering + technical terminology, not intended to be memory intensive (yet).
-- Plover: free, somewhat consistent, has medical terminology, not brief heavy.
+- Plover: free, somewhat consistent, has medical terminology, not brief heavy derived from StenEd
 - [Lapwing](https://github.com/aerickt/steno-dictionaries/wiki/Lapwing-Theory-Reference-Page): consistent, moderate writing out replacement for main.json (plover), not brief heavy.
+- [Platinum](https://platinumsteno.com/downloads/platinum-steno-ncrs-theory-dictionary/) derived from StenEd
 - [Philadelphia](https://www.dropbox.com/s/fa7fch2eocubrde/Philadelphia%20Clinic.pdf?dl=0): similar to plover?
 
 ## Not Free
