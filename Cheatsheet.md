@@ -525,6 +525,13 @@ TODO
 
 ## Random Stuff
 
+### `SPWR*` → `Vnth-`
+
+|                                        |                              |                                    |
+|----------------------------------------|------------------------------|------------------------------------|
+| `SPWAO*UFPL` → `enthusiasm`            | `SPWROEPLG` → `anthropology` | `SPWRO*EFRPL` → `anthropomorphism` |
+| `SPWROEP/PHOFRPL` → `anthropomorphism` |                              |                                    |
+
 ### `^TR` → `art` ([*BLT](https://discord.com/channels/136953735426473984/1063316449336250408/1087986594880966738))
 
 |                      |                          |                             |
