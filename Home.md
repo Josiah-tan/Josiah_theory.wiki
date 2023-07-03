@@ -72,5 +72,5 @@
 # Notable repositories
 
 - [Stan](https://github.com/stanographer/steno-dictionaries) (stanographer), magnum style dictionary
-- [Paul](https://github.com/paulfioravanti) platinum user, vim snippets, coder
+- [Paul](https://github.com/paulfioravanti) plover user, vim snippets, coder
 - [*BLT](https://github.com/hftf/roirpt) preinitial schwa user
