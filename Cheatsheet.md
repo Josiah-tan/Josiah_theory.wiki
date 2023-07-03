@@ -321,15 +321,17 @@
 | `^STAO*EUD` → `outside a`           | `^STPHAO*EUD` → `inside a`         | `^STPHAO*EUFPL` → `inside them`    |
 | `^STPHAO*EUFRBG` → `inside of your` | `^STPHAO*EURBG` → `inside your`    | `^STPHAOEUBLS` → `inside their`    |
 
-## `^S-S` → `as _ as` (Josiah)
+## `^S-S` → `as _ as`  (Josiah)
+
+- `S` → `is`, `S*` → `so`, `^S` → as (Josiah)
 
 |----------------------------|--------------------------------|----------------------------------|
-| `STPAOU` → `so few`        | `^STPAOU` → `as few`           | `^STPAOUS` → `as few as`         |
 | `SHROPBG` → `so long`      | `^SHROPBG` → `as long`         | `^SHROPBGS` → `as long as`       |
 | `SHROPBG` → `is long`      | `SHRO*PBG` → `so long`         | `^SHROPBG` → `as long`           |
 | `^SHROPBGS` → `as long as` | `^SHROPBGTS` → `as long as it` | `^SHRO*PBGTS` → `as long as the` |
 | `STPAR` → `is far`         | `SO*EFR` → `so far`            | `STPA*R` → `so far`              |
-| `^STPAR` → `as far`        | `^STPARS` → `as far as`        |                                  |
+| `^STPAR` → `as far`        | `^STPARS` → `as far as`        | `STPAOU` → `is few`              |
+| `STPAO*U` → `so few`       | `^STPAOU` → `as few`           | `^STPAOUS` → `as few as`         |
 
 
 # Plover Concepts
