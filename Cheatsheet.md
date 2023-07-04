@@ -252,6 +252,17 @@
 | `PHAOURLDZ` → `modularised` | `PHAOURLGZ` → `modularising` | `PHAOULGS` → `modulation` |
 | `PHAOURLT` → `modularity`   | `PHAOURLD` → `modular`       | `PHAOULDZ` → `modules`    |
 
+- Pixel [(Josiah & Kaoffie)](https://discord.com/channels/136953735426473984/827241377020379186/1125065992775680010):
+
+|---------------------------|---------------------------|--------------------------|
+| `PEUFL` → `pixel`         | `PEUFLT` → `pixelate`     | `PEUFLS` → `pixelise`    |
+| `PEUFLGZ` → `pixelising`  | `PEUFLDZ` → `pixelised`   | `PEUFLGS` → `pixelation` |
+| `PEUFLZ` → `pixels`       | `P*EUFL` → `piffle`       | `P*EUFLT` → `pistol`     |
+| `PEUFB` → `positive`      | `PEUFBL` → `positively`   | `P*EUFBT` → `positivity` |
+| `P*EUFBTD` → `positivity` | `PEUFBT` → `pivot`        | `PEUFT` → `pit of`       |
+| `PEUT/TPAUL` → `pit fall` | `PEUT/TPA*UL` → `pitfall` | `P-FLT` → `pitfall`      |
+
+
 - revolute method 1 (Josiah - preferred):
 
 |                                |                                 |                              |
