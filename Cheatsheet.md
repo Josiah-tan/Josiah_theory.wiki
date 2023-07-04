@@ -491,7 +491,7 @@
 | `TPR-PL` → `for me` | `TPR*PL` → `for my` | `TPR*FPL` → `for them` |
 | `^TPH-PL` → `on me` | `^TPH*PL` → `on my` | `^TPH*FPL` → `on them` |
 
-`
+
 # Ed Varallo concepts
 ## Wildcard
 
