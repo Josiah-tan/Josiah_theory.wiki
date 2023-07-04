@@ -401,10 +401,12 @@
 
 ### `-DZ` → `{^ing}`
 
-|                         |                     |                     |
-|-------------------------|---------------------|---------------------|
-| `WEUPBGDZ` → `winning`  | `WEUPBDZ` → `winds` | `WEUPBG` → `wing`   |
-| `W*EUPBGDZ` → `winking` | `SOBG` → `sock`     | `SOBDZ` → `sobbing` |
+|                    |                         |
+|--------------------|-------------------------|
+| `SOBG` → `sock`    | `SOBDZ` → `sobbing`     |
+| `SEUPBG` → `sing`  | `SEUPBGDZ` → `singing`  |
+| `S*EUPBG` → `sink` | `S*EUPBGDZ` → `sinking` |
+| `SEUPB` → `sin`    | `SEUPBDZ` → `sinning`   |
 
 ### `KPW` → `i/e/amp-`
 
