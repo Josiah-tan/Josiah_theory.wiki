@@ -107,24 +107,24 @@
 
 - `*R` → `re-` (Josiah)
 
-|                               |                                  |                              |
-|-------------------------------|----------------------------------|------------------------------|
-| `PHRAES` → `place`            | `PHRAERS` → `replace`            | `PHRA*EFRD` → `replaced`     |
-| `PHRAEFR` → `placer`          | `PHRAEFG` → `placing`            | `PHRAEFPLT` → `placement`    |
-| `PHRA*EFRPLT` → `replacement` | `PHRA*EFRG` → `replacing`        | `PHRA*ERSZ` → `replace {^s}` |
-| `PRO*U` → `produce`           | `PRO*UR` → `reproduce`           | `PRO*URBGS` → `reproduction` |
-| `KRUBGT` → `construct`        | `KR*URBGDZ` → `reconstructing`   | `KR*URBGT` → `reconstruct`   |
-| `KRUBGS` → `construction`     | `KR*URBGS` → `reconstruction`    | `KRUBGDZ` → `constructing`   |
-| `KRURBGT` → `constructor`     | `KR*URBGTD` → `reconstruct {^ed} | `KRUBGTD` → `constructed`    |
-| `TPRA*RBGT` → `refract`       | `TPHR*ERBGT` → `reflect`         | `TPHR*ERBGS` → `reflection`  |
-| `TPHRO*ERBGT` → `reflector`   | `TPHRUBGS` → `flux`              | `TPHR*URBGS` → `reflux`      |
+|                               |                                |                              |
+|-------------------------------|--------------------------------|------------------------------|
+| `PHRAES` → `place`            | `PHRAERS` → `replace`          | `PHRA*EFRD` → `replaced`     |
+| `PHRAEFR` → `placer`          | `PHRAEFG` → `placing`          | `PHRAEFPLT` → `placement`    |
+| `PHRA*EFRPLT` → `replacement` | `PHRA*EFRG` → `replacing`      | `PHRA*ERSZ` → `replaces`     |
+| `PRO*U` → `produce`           | `PRO*UR` → `reproduce`         | `PRO*URBGS` → `reproduction` |
+| `KRUBGT` → `construct`        | `KR*URBGDZ` → `reconstructing` | `KR*URBGT` → `reconstruct`   |
+| `KRUBGS` → `construction`     | `KR*URBGS` → `reconstruction`  | `KRUBGDZ` → `constructing`   |
+| `KRURBGT` → `constructor`     | `KR*URBGTD` → `reconstructed`  | `KRUBGTD` → `constructed`    |
+| `TPRA*RBGT` → `refract`       | `TPHR*ERBGT` → `reflect`       | `TPHR*ERBGS` → `reflection`  |
+| `TPHRO*ERBGT` → `reflector`   | `TPHRUBGS` → `flux`            | `TPHR*URBGS` → `reflux`      |
 
 - `R*` → `re-` (plover?)
 
-|                         |                                 |                               |
-|-------------------------|---------------------------------|-------------------------------|
-| `KURS` → `curse`        | `KR*URS` → `recurse`            | `KR*URGS` → `recursion`       |
-| `PR*URBL` → `republish` | `PR*URBLG` → `republish {^ing}` | `PR*URBLZ` → `republish {^s}` |
+|                         |                             |                           |
+|-------------------------|-----------------------------|---------------------------|
+| `KURS` → `curse`        | `KR*URS` → `recurse`        | `KR*URGS` → `recursion`   |
+| `PR*URBL` → `republish` | `PR*URBLG` → `republishing` | `PR*URBLZ` → `republishs` |
 
 ## `-FRP` → `-mp` or `-chr`
 
@@ -133,7 +133,7 @@
 |                             |                           |                              |
 |-----------------------------|---------------------------|------------------------------|
 | `PHAFRP` → `mature`         | `PHAFRPT` → `maturity`    | `PHAFRPLGS` → `maturation`   |
-| `PHAFRPD` → `mature {^ed}`  | `PHAFRPZ` → `mature {^s}` | `PHAFRPLGS` → `maturational` |
+| `PHAFRPD` → `matured`       | `PHAFRPZ` → `matures`     | `PHAFRPLGS` → `maturational` |
 | `PREFRP` → `premature`      | `^PREFRP` → `a premature` | `PHA*FRPLD` → `maturely`     |
 | `PHAFRPL` → `maturely`      | `^PHAFRP` → `immature`    | `^PHAFRPT` → `immaturity`    |
 | `^PHA*FRPLD` → `immaturely` | `^PHR-FRP` → `armature`   | `ARPL/KHUR` → `armature`     |
@@ -145,10 +145,10 @@
 |---------------------------------|----------------------------|-------------------------------|
 | `TEFRP` → `temp`                | `T*EFRP` → `temper`        | `TEFRPT` → `tempt`            |
 | `TEFRPL` → `temple`             | `TOEFRPL` → `temporal`     | `TO*EFRPLD` → `temporally`    |
-| `THROEFRPL` → `temporally`      | `T*EFRPD` → `temper {^ed}` | `TEFRPGS` → `temptation`      |
-| `TEFRPGT` → `tempt {^ing}`      | `TEFRPB` → `temperature`   | `TAEFRPT` → `temperate`       |
-| `^STEFRPGTS` → `as tempting as` | `^TEFRPT` → `attempt`      | `^TEFRPGT` → `attempt {^ing}` |
-| `^TEFRPTS` → `attempt {^s}`     | `^TPHEFRPT` → `in attempt` | `^TPH*EFRPTS` → `in attempts` |
+| `THROEFRPL` → `temporally`      | `T*EFRPD` → `tempered`     | `TEFRPGS` → `temptation`      |
+| `TEFRPGT` → `tempting`          | `TEFRPB` → `temperature`   | `TAEFRPT` → `temperate`       |
+| `^STEFRPGTS` → `as tempting as` | `^TEFRPT` → `attempt`      | `^TEFRPGT` → `attempting`     |
+| `^TEFRPTS` → `attempts`         | `^TPHEFRPT` → `in attempt` | `^TPH*EFRPTS` → `in attempts` |
 | `^TPH*EFRPTS` → `in attempt to` |                            |                               |
 
 ## `-FRB` → `-mb` or `rv`
@@ -170,9 +170,9 @@
 | `HRUFRPB` → `lurch` | `HR*UFRPB` → `lunch` | `HRAFRPBT` → `laminate` |
 
 ## `-FRPL` → `mm` (Kaoffie)
-|                        |                           |                         |
-|------------------------|---------------------------|-------------------------|
-| `HOEFRPLD` → `homemade` | `HO*EFRPLD` → `home made` | `^TPEUFRPL` → `optimum` | `
+|                         |                           |                         |
+|-------------------------|---------------------------|-------------------------|
+| `HOEFRPLD` → `homemade` | `HO*EFRPLD` → `home made` | `^TPEUFRPL` → `optimum` |
 
 ## `-FRL` → `ml` (Kaoffie)
 
@@ -199,11 +199,11 @@
 
 - `ly` (Josiah):
 
-|                    |                       |                      |
-|--------------------|-----------------------|----------------------|
-| `SKWREL` → `gel`   | `SKWRELD` → `gelled`  | `SKWR*ELD` → `jelly` |
-| `HROL` → `lol`     | `HROLD` → `lol {^ed}` | `HRO*LD` → `lolly`   |
-| `SPHEL` → `smell`  | `SPHELD` → `smelled`  | `SPH*ELD` → `smelly` |
+|                   |                      |                      |
+|-------------------|----------------------|----------------------|
+| `SKWREL` → `gel`  | `SKWRELD` → `gelled` | `SKWR*ELD` → `jelly` |
+| `HROL` → `lol`    | `HROLD` → `lolled`   | `HRO*LD` → `lolly`   |
+| `SPHEL` → `smell` | `SPHELD` → `smelled` | `SPH*ELD` → `smelly` |
 
 ## `-BLG` → `cally`, `*BLG` → `cal` or `ckle`
 
@@ -273,11 +273,11 @@
 
 - revolute method 2 (Josiah):
 
-|                                     |                                 |                                |
-|-------------------------------------|---------------------------------|--------------------------------|
-| `WROELT` → `revolute`               | `WRO*ERLGS` → `revolutionarily` | `WROELGZ` → `revolutionise`    |
-| `WROELGD` → `revolutionised`        | `WROELGDZ` → `revolutionising`  | `WROELGS` → `revolution`       |
-| `WROELGZ/-Z` → `revolutionise {^s}` | `WROERLGS` → `revolutionary`    | `WROELGSZ` → `revolution {^s}` |
+|                                 |                                 |                             |
+|---------------------------------|---------------------------------|-----------------------------|
+| `WROELT` → `revolute`           | `WRO*ERLGS` → `revolutionarily` | `WROELGZ` → `revolutionise` |
+| `WROELGD` → `revolutionised`    | `WROELGDZ` → `revolutionising`  | `WROELGS` → `revolution`    |
+| `WROELGZ/-Z` → `revolutionises` | `WROERLGS` → `revolutionary`    | `WROELGSZ` → `revolutions`  |
 
 ## `-FR`→ `me` and `*FR` → `my` (Josiah)
 
@@ -618,13 +618,13 @@ TODO
 
 - *BLT uses ^TWR, but this conflicts with modified Jeff phrasing
 
-|                                       |                                   |                               |
-|---------------------------------------|-----------------------------------|-------------------------------|
-| `^TWHREUBG` → `electric`              | `^TWHREUFT` → `electricity`       | `^TWHREUGS` → `electrician`   |
-| `^TWHREUBLG` → `electrically`         | `^TWHR*EUBLG` → `electrical`      | `^TWHROPB` → `electron`       |
-| `^TWHRO*PBG` → `electronic`           | `^TWHROE` → `electro`             | `^TWHROEGT` → `electromagnet` |
-| `^TWHRO*EGT` → `electromagnetic`      | `^TWHROEFPL` → `electromagnetism` | `^TWHRAU` → `{electro^}`      |
-| `^TWHRAU/PHEGT` → `{electro^} magnet` |                                   |                               |
+|                                   |                                   |                               |
+|-----------------------------------|-----------------------------------|-------------------------------|
+| `^TWHREUBG` → `electric`          | `^TWHREUFT` → `electricity`       | `^TWHREUGS` → `electrician`   |
+| `^TWHREUBLG` → `electrically`     | `^TWHR*EUBLG` → `electrical`      | `^TWHROPB` → `electron`       |
+| `^TWHRO*PBG` → `electronic`       | `^TWHROE` → `electro`             | `^TWHROEGT` → `electromagnet` |
+| `^TWHRO*EGT` → `electromagnetic`  | `^TWHROEFPL` → `electromagnetism` | `^TWHRAU` → `{electro^}`      |
+| `^TWHRAU/PHEGT` → `electromagnet` |                                   |                               |
 
 ## nasal `n-` (*BLT)
 
