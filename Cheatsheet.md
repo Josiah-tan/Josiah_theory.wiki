@@ -320,12 +320,14 @@
 
 ## `^WR` → `over-` (Josiah)
 
+|                      |                         |
 |----------------------|-------------------------|
 | `^WR-F` → `overview` | `^WR*LG` → `overlook`   |
 | `^WR-L` → `overlay`  | `^WR-FRL` → `overwhelm` |
 
 ## `^STAOEUD` → `outside` `^STPHAOEUD` → `inside` (Josiah)
 
+|                                     |                                    |                                    |
 |-------------------------------------|------------------------------------|------------------------------------|
 | `^STAOEUFD` → `outside of`          | `^STAO*EUFTD` → `outside of the`   | `^STAOEUFTD` → `outside of it`     |
 | `^STAOEULGTS` → `outside that`      | `^STAOEUFLGTS` → `outside of that` | `^STAOEUFBLS` → `outside of their` |
@@ -336,6 +338,7 @@
 
 - `S` → `is`, `S*` → `so`, `^S` → as (Josiah)
 
+|                            |                                |                                  |
 |----------------------------|--------------------------------|----------------------------------|
 | `SHROPBG` → `so long`      | `^SHROPBG` → `as long`         | `^SHROPBGS` → `as long as`       |
 | `SHROPBG` → `is long`      | `SHRO*PBG` → `so long`         | `^SHROPBG` → `as long`           |
@@ -355,7 +358,7 @@
 
 |                     |                      |
 |---------------------|----------------------|
-| `TPAEUTD` → `fated` | `TPA*EUTD` → `faded`  |
+| `TPAEUTD` → `fated` | `TPA*EUTD` → `faded` |
 | `EPBTD` → `ended`   | `*EPBTD` → `end the` |
 
 ## `SPW` → `a/e/int`
@@ -858,6 +861,7 @@ TODO
 
 ### `AURB` → `rb` else `sh` [(Elizabeth)](https://discord.com/channels/136953735426473984/850891109140004864/1046954650038976513)
 
+|                      |                     |                     |
 |----------------------|---------------------|---------------------|
 | `KAURB` → `carb`     | `KARB` → `cash`     | `KAERB` → `cache`   |
 | `PWAURB` → `barb`    | `PWARB` → `bash`    | `PWAERB` → `banish` |
