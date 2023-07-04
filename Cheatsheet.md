@@ -415,7 +415,7 @@
 |---------------------------------|-----------------------------|------------------------------|
 | `KPWROFB` → `improv`            | `KPWRO*FB` → `improve`      | `KPWRO*FPLT` → `improvement` |
 | `KPWRO*FBDZ` → `improving`      | `KPWRO*FBD` → `improved`    | `KPWROEFBS` → `improvise`    |
-| `KPWROEFGS` → `improvisation`   | `KPWROEFBZ` → `improvising` | `KPWROEFBSZ` → `improvises`  |
+| `KPWROEFGS` → `improvisation`   | `KPWROEFGZ` → `improvising` | `KPWROEFBSZ` → `improvises`  |
 | `KPWOUR` → `empower`            | `KPWOURPLT` → `empowerment` | `KPWOURG` → `empowering`     |
 | `KPWHREUF` → `amplify`          | `KPWHREUFR` → `amplifier`   | `KPWHREUFD` → `amplified`    |
 | `KPWHREUFBGS` → `amplification` | `KPWHREUFG` → `amplifying`  | `KPWHREUFZ` → `amplifies`    |
