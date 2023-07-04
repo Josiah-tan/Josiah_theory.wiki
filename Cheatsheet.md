@@ -720,10 +720,10 @@ TODO
 | `SKWREBL` → `jello`   | `PEUBL` → `pillow`       | `TPEBL` → `fellow`   |
 | `TPEBL` → `fellow`    | `PHEBL` → `mellow`       | `PWEBL` → `below`    |
 | `PWHR*EBL` → `bellow` | `PWHROE` → `blow`        | `PW-BL` → `blow`     |
-| `PWEUBL` → `billow`   | `SWABL` → `swallow`      | `HO*BL` → `hollow`   |
-| `HOBL` → `hobble`     | `SHABL` → `shallow`      | `WAUBL` → `wallow`   |
+| `HOBL` → `hobble`     | `HOEBL` → `hollow`       | `HO*BL` → `hollow`   |
+| `PWEUBL` → `billow`   | `SHABL` → `shallow`      | `WAUBL` → `wallow`   |
 | `WABL` → `wallow`     | `^PWRAEL` → `umbrella`   | `UFRBL` → `umbrella` |
-| `PWREBL` → `umbrella` | `PWEUBLDZ` → `billowing` |                      |
+| `PWREBL` → `umbrella` | `PWEUBLDZ` → `billowing` | `SWABL` → `swallow`  |
 
 ## `-FBG` → `stic`
 
