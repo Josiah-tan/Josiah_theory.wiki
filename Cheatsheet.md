@@ -254,6 +254,7 @@
 
 - Pixel [(Josiah & Kaoffie)](https://discord.com/channels/136953735426473984/827241377020379186/1125065992775680010):
 
+|                           |                           |                          |
 |---------------------------|---------------------------|--------------------------|
 | `PEUFL` → `pixel`         | `PEUFLT` → `pixelate`     | `PEUFLS` → `pixelise`    |
 | `PEUFLGZ` → `pixelising`  | `PEUFLDZ` → `pixelised`   | `PEUFLGS` → `pixelation` |
