@@ -477,7 +477,7 @@
 
 ### `-T` → `it`, `*T` → `the` (Josiah)
 
-- magnum switches the order
+- magnum switches `it` and `the`
 
 |                       |                        |
 |-----------------------|------------------------|
