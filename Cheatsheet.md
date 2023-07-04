@@ -401,12 +401,13 @@
 
 ### `-DZ` → `{^ing}`
 
-|                    |                         |
-|--------------------|-------------------------|
-| `SOBG` → `sock`    | `SOBDZ` → `sobbing`     |
-| `SEUPBG` → `sing`  | `SEUPBGDZ` → `singing`  |
-| `S*EUPBG` → `sink` | `S*EUPBGDZ` → `sinking` |
-| `SEUPB` → `sin`    | `SEUPBDZ` → `sinning`   |
+|                     |                         |
+|---------------------|-------------------------|
+| `SOBG` → `sock`     | `SOBDZ` → `sobbing`     |
+| `SEUPBG` → `sing`   | `SEUPBGDZ` → `singing`  |
+| `S*EUPBG` → `sink`  | `S*EUPBGDZ` → `sinking` |
+| `SEUPB` → `sin`     | `SEUPBDZ` → `sinning`   |
+| `KAPGS` → `caption` | `KAPGDZ` → `captioning` |
 
 ### `KPW` → `i/e/amp-`
 
