@@ -547,9 +547,10 @@ TODO
 
 ## `*S` → `-st`
 
-|                  |                   |
-|------------------|-------------------|
-| `PW*ES` → `best` | `HR*EUS` → `list` |
+|                   |                       |                           |                        |
+|-------------------|-----------------------|---------------------------|------------------------|
+| `PW*ES` → `best`  | `PW*EFS` → `best of`  | `PW*EFTS` → `best of the` | PWEFTS` → `best of it` |
+| `HR*EUS` → `list` | `HR*EUFS` → `list of` | `HREUFT` → `lift`         |                        |
 
 # [*BLT](https://github.com/hftf/roirpt) concepts
 
