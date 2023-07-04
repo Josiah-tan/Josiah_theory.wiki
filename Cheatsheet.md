@@ -348,6 +348,13 @@
 | `^STPAR` → `as far`        | `^STPARS` → `as far as`        | `STPAOU` → `is few`              |
 | `STPAO*U` → `so few`       | `^STPAOU` → `as few`           | `^STPAOUS` → `as few as`         |
 
+## `sense` (Josiah)
+
+|                                |                             |                                |
+|--------------------------------|-----------------------------|--------------------------------|
+| `PHAEFPBS` → `make sense`      | `PHAEFPBSZ` → `makes sense` | `PHAEFPBGZ` → `making sense`   |
+| `PHAEFPBDZ` → `making sense`   | `PHAEFPBD` → `made sense`   | `THAEFPBS` → `that make sense` |
+| `THAEFPBD` → `that made sense` |                             |                                |
 
 # Plover Concepts
 
@@ -556,6 +563,14 @@ TODO
 # [*BLT](https://github.com/hftf/roirpt) concepts
 
 ## Random Stuff
+
+### `^WR` → `eur-`
+
+|                            |                        |                         |
+|----------------------------|------------------------|-------------------------|
+| `^WREUPDZ` → `Euripides`   | `^WROEP` → `Europe`    | `^WRAEBG` → `eureka`    |
+| `^WRAOEBG/KWRA` → `eureka` | `^WRAEURB` → `Eurasia` | `^WRAEUGS` → `Eurasian` |
+
 
 ### `SPWR*` → `Vnth-`
 
