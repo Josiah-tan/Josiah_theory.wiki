@@ -536,6 +536,14 @@ experimental - todo
 | `SAOEUD/TOZ` → `side to side` | `TPAES/TOZ` → `face to face`         | `PWABG/TOZ` → `back to back` |
 | `HAPBD/TOZ` → `hand to hand`  | `TPRAUPLT/TOZ` → `from time to time` |                              |
 
+### `P-Z` → `_ by _` ([Kaoffie](https://discord.com/channels/136953735426473984/827241377020379186/1126079626041639043))
+
+- Kaoffie recommended `PW-Z` but `P-Z` is consistent with Josiah theory
+
+|                               |
+|-------------------------------|----------------------------------------|--------------------------------|
+| `SAOEUD/P-Z` → `side by side` | `SHOURLD/P-Z` → `shoulder by shoulder` | `PAOES/P-Z` → `piece by piece` |
+
 ### `S-Z` (Ed)
 
 - wildcard for miscellaneous common phrases
