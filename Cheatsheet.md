@@ -242,7 +242,7 @@
 |-------------------------|--------------------------|----------------------------|
 | `KHRAL` → `local`       | `KHRA*LD` → `locally`    | `KHRALS` → `localise`      |
 | `KHRALDZ` → `localised` | `KHRALGZ` → `localising` | `KHRALGS` → `localisation` |
-| `KHRALZ` → `locals`     | `KHRALT` → `locality     |                            |
+| `KHRALZ` → `locals`     | `KHRALT` → `locality'    |                            |
 
 - module (Josiah):
 
