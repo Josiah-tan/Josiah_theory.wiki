@@ -521,15 +521,29 @@
 
 ### `ORT` → `_ or _` (Ed)
 
-TODO
+- conflicts `ORT` → `or it` and `O*RT` → `or the`
+experimental - todo
 
 #### `OFRPLT` → `_ or _{.}` and `ORBGTS` → `_ or _,` (Josiah)
 
-TODO
- 
+
+experimental - todo
+
+### `TOZ` → `_ to _` ([Kaoffie](https://discord.com/channels/136953735426473984/827241377020379186/1126079626041639043))
+
+|                               |                                      |                              |
+|-------------------------------|--------------------------------------|------------------------------|
+| `SAOEUD/TOZ` → `side to side` | `TPAES/TOZ` → `face to face`         | `PWABG/TOZ` → `back to back` |
+| `HAPBD/TOZ` → `hand to hand`  | `TPRAUPLT/TOZ` → `from time to time` |                              |
+
 ### `S-Z` (Ed)
 
-TODO
+- wildcard for miscellaneous common phrases
+
+|                               |                                             |
+|-------------------------------|---------------------------------------------|
+| `^TPHOFRTS` → `in no way`     | `^TPHOFRTS/S-Z` → `in no way shape or form` |
+| `TKAEU/S-Z` → `day after day` |                                             |
 
 # Phoenix Concepts
 
@@ -571,13 +585,13 @@ TODO
 | `^WREUPDZ` → `Euripides`   | `^WROEP` → `Europe`    | `^WRAEBG` → `eureka`    |
 | `^WRAOEBG/KWRA` → `eureka` | `^WRAEURB` → `Eurasia` | `^WRAEUGS` → `Eurasian` |
 
-
 ### `SPW*` → `Vnth-`
 
 |                                        |                              |                                    |
 |----------------------------------------|------------------------------|------------------------------------|
 | `SPWAO*UFPL` → `enthusiasm`            | `SPWROEPLG` → `anthropology` | `SPWRO*EFRPL` → `anthropomorphism` |
-| `SPWROEP/PHOFRPL` → `anthropomorphism` |                              |                                    |
+| `SPWROEP/PHOFRPL` → `anthropomorphism` | `SPWA*` → `in that`          | `SPW*` → `in this`                 |
+| `SPWA*BGS` → `in that case`            | `SPW*BGS` → `in this case`   |                                    |
 
 ### `^TR` → `art` ([*BLT](https://discord.com/channels/136953735426473984/1063316449336250408/1087986594880966738))
 
@@ -649,30 +663,32 @@ TODO
 | `^TWHRO*EGT` → `electromagnetic`  | `^TWHROEFPL` → `electromagnetism` | `^TWHRAU` → `{electro^}`      |
 | `^TWHRAU/PHEGT` → `electromagnet` |                                   |                               |
 
-## nasal `n-` (*BLT)
+## Nasal `Vn-` (*BLT)
 
-### `^STKP` → `nj-` (*BLT)
+### `^STKP` → `Vnj-` (*BLT)
+
+- *BLT uses `^SKWHR` but conflicts with modified Jeff phrasing
 
 |                        |                      |                        |                              |
 |------------------------|----------------------|------------------------|------------------------------|
 | `^STKPEL` → `angel`    | `^STKPOEU` → `enjoy` | `^STKPEUPB` → `engine` | `^STKPAOERG` → `engineering` |
 | `^STKPEBGT` → `inject` |                      |                        |                              |
 
-### `^STKPW` → `ng-` (*BLT)
+### `^STKPW` → `Vng-` (*BLT)
 
  |                                |                            |                            |
  |--------------------------------|----------------------------|----------------------------|
  | `^STKPW-L` → `angle`           | `^STKPWER` → `anger`       | `^STKPWREU` → `angry`      |
  | `^STKPWRAOEPBT` → `ingredient` | `^STKPWHRAPBD` → `England` | `^STKPWAEUPBLG` → `engage` |
 
-### `^TKP` → `nk-` (*BLT)
+### `^TKP` → `Vnk-` (*BLT)
 
 |                             |                          |                           |
 |-----------------------------|--------------------------|---------------------------|
 | `^TKPOURPBLG` → `encourage` | `^TKPOPL` → `income`     | `^TKPREBGT` → `incorrect` |
 | `^TKPRAOES` → `increase`    | `^TKPHRAOUD` → `include` |                           |
 
-### `TPW` → `nf` (*BLT)
+### `TPW` → `Vnf` (*BLT)
 
 <!-- ## `TPW` or `STW` → `Vnf-` -->
 
