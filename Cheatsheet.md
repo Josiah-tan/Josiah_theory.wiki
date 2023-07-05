@@ -226,7 +226,7 @@
 | `PH*EUFBLG` → `mystical`    | `PHEUFBLG` → `mystically`    |
 | `SPH*ERBLG` → `symmetrical` | `SPHERBLG` → `symmetrically` |
 
-## `-DZ` → `ised`, `-GDZ` →` ise-ing`, `-S` → `ise`, `-FGS` → `ise-shun`, `-SZ` → `ises`
+## `-DZ` → `ised`, `-GZ` →` ise-ing`, `-S` → `ise`, `-FGS` → `ise-shun`, `-SZ` → `ises`
 
 - stable (Josiah):
 
