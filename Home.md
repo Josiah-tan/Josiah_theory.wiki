@@ -9,11 +9,11 @@
 
 - [downloadable](https://github.com/Josiah-tan/Josiah_theory) json dictionaries:
 
-| dictionary     | description        |
-|----------------|--------------------|
-| user.json      | main Josiah theory |
-| greek.json     | α β γ              |
-| stitching.json | s-p-e-l-l-i-n      |
+| dictionary                                                                             | description        |
+|----------------------------------------------------------------------------------------|--------------------|
+| [user.json](https://github.com/Josiah-tan/Josiah_theory/blob/main/user.json)           | main Josiah theory |
+| [greek.json](https://github.com/Josiah-tan/Josiah_theory/blob/main/greek.json)         | α β γ              |
+| [stitching.json](https://github.com/Josiah-tan/Josiah_theory/blob/main/stitching.json) | s-p-e-l-l-i-n      |
 
 
 # Goals
