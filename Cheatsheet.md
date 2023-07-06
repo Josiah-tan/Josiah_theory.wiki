@@ -530,59 +530,80 @@
 | `TPR-PL` → `for me` | `TPR*PL` → `for my` | `TPR*FPL` → `for them` |
 | `^TPH-PL` → `on me` | `^TPH*PL` → `on my` | `^TPH*FPL` → `on them` |
 
+## Left Hand Phrase Starters
+
+
+### `PWR` → `before`
+
+|                          |                           |
+|--------------------------|---------------------------|
+| `PWR-TD` → `before they` | `PWR-FRBLG` → `before we` |
+
+### `PWH` → `but`
+
+|                         |                           |
+|-------------------------|---------------------------|
+| `PWH-BLS` → `but their` | `PWH*BLS` → `but they're` |
+
+### `KPW` → `about`
+
+|                          |                       |
+|--------------------------|-----------------------|
+| `KPW*RBG` → `about your` | `KPW*Z` → `about his` |
 
 # Ed Varallo concepts
 ## Wildcard
 
 - multistroke phrases using a wildcard stroke
 
-### `S-D` → `_ and _` (Ed)
-
-|                             |                                |
-|-----------------------------|--------------------------------|
-| `U/S-D` → `you and me`      | `PHUPL/S-D` → `mum and dad`    |
-| `UPZ/S-D` → `ups and downs` | `HREFT/S-D` → `left and right` |
-
-#### `S-FPLTD` → `_ and _{.}` and `S-RBGD` → `_ and _,` (Josiah)
-
-|                                 |                                       |
-|---------------------------------|---------------------------------------|
-| `TPH/S-FPLTD` → `in and out{.}` | `PHUPLZ/S-FPLTD` → `mums and dads{.}` |
-| `UP/S-RBGD` → `up and down,`    | `TPHORT/S-RBGD` → `north and south,`  |
-
-### `ORT` → `_ or _` (Ed)
-
-- conflicts `ORT` → `or it` and `O*RT` → `or the`
-experimental - todo
-
-#### `OFRPLT` → `_ or _{.}` and `ORBGTS` → `_ or _,` (Josiah)
-
-
-experimental - todo
-
-### `TOZ` → `_ to _` ([Kaoffie](https://discord.com/channels/136953735426473984/827241377020379186/1126079626041639043))
-
-|                               |                                      |                              |
-|-------------------------------|--------------------------------------|------------------------------|
-| `SAOEUD/TOZ` → `side to side` | `TPAES/TOZ` → `face to face`         | `PWABG/TOZ` → `back to back` |
-| `HAPBD/TOZ` → `hand to hand`  | `TPRAUPLT/TOZ` → `from time to time` |                              |
-
-### `P-Z` → `_ by _` ([Kaoffie](https://discord.com/channels/136953735426473984/827241377020379186/1126079626041639043))
-
-- Kaoffie recommended `PW-Z` but `P-Z` is consistent with Josiah theory
-
-|                               |
-|-------------------------------|----------------------------------------|--------------------------------|
-| `SAOEUD/P-Z` → `side by side` | `SHOURLD/P-Z` → `shoulder by shoulder` | `PAOES/P-Z` → `piece by piece` |
-
 ### `S-Z` (Ed)
 
 - wildcard for miscellaneous common phrases
+- use as last resort
 
-|                               |                                             |
-|-------------------------------|---------------------------------------------|
-| `^TPHOFRTS` → `in no way`     | `^TPHOFRTS/S-Z` → `in no way shape or form` |
-| `TKAEU/S-Z` → `day after day` |                                             |
+|                               |                                  |
+|-------------------------------|----------------------------------|
+| `TKAEU/S-Z` → `day after day` | `WUPBS/S-Z` → `once upon a time` |
+
+###  `SKP-Z` → `_ and _` (Josiah)
+
+- Ed uses `S-D` → `_ and _`
+
+|                                  |                                |
+|----------------------------------|--------------------------------|
+| `U/SKP-Z` → `you and me`         | `UPZ/SKP-Z` → `ups and downs`  |
+| `HREFT/SKP-Z` → `left and right` | `PHOPL/SKP-Z` → `mom and dad`  |
+
+### `SR-Z` → `_ or _` (Josiah)
+
+- the Ed version has conflicts `ORT` → `or it` and `O*RT` → `or the`
+
+|                           |                                              |
+|---------------------------|----------------------------------------------|
+| `UP/SR-Z` → `up or down`  | `TKED/SR-Z` → `dead or alive`                |
+| `^TPHOFRTS` → `in no way` | `^TPHOFRTS/SR-Z` → `in no way shape or form` |
+|
+
+### `STOZ` → `_ to _` ([Awnmpl](https://discord.com/channels/136953735426473984/827241377020379186/1126058202514071672))
+
+|                                |                                       |                               |
+|--------------------------------|---------------------------------------|-------------------------------|
+| `SAOEUD/STOZ` → `side to side` | `TPAES/STOZ` → `face to face`         | `PWABG/STOZ` → `back to back` |
+| `HAPBD/STOZ` → `hand to hand`  | `TPRAUPLT/STOZ` → `from time to time` |                               |
+
+### `SP-Z` → `_ by _` ([Kaoffie](https://discord.com/channels/136953735426473984/827241377020379186/1126079626041639043))
+
+|                                |                                         |                                 |
+|--------------------------------|-----------------------------------------|---------------------------------|
+| `SAOEUD/SP-Z` → `side by side` | `SHOURLD/SP-Z` → `shoulder by shoulder` | `PAOES/SP-Z` → `piece by piece` |
+
+### `S-RBGZ` and `S-FPLZ` ([Josiah](https://discord.com/channels/136953735426473984/827241377020379186/1126105168581234718))
+
+- for comma and full stop respectively
+
+|                                                  |                                             |
+|--------------------------------------------------|---------------------------------------------|
+| `KHRUG/S-RBGZ` → `including but not limited to,` | `TERPLZ/S-FPLZ` → `terms and conditions{.}` |
 
 # Phoenix Concepts
 
