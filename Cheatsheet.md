@@ -356,6 +356,37 @@
 | `PHAEFPBDZ` → `making sense`   | `PHAEFPBD` → `made sense`   | `THAEFPBS` → `that make sense` |
 | `THAEFPBD` → `that made sense` |                             |                                |
 
+## `self` (Josiah)
+
+|                  |                        |                           |                              |
+|------------------|------------------------|---------------------------|------------------------------|
+| `KWRUR` → `your` | `KWR*URS` → `yourself` | `TW*URS` → `to yourself`  | `TW*URSZ` → `to yourselves`  |
+| `HER` → `her`    | `H*ERS` → `herself`    | `TW*ERS` → `to herself`   |                              |
+| `HEUPL` → `him`  | `H*EUPLS` → `himself`  | `TW*EUPLS` → `to himself` |                              |
+| `PHEU` → `my`    | `PHAO*EUS` → `myself`  | `TWAO*EUS` → `to myself`  |                              |
+| `OUR` → `our`    | `O*URS` → `ourself`    | `TWO*URS` → `to ourself`  | `TWO*URSZ` → `to ourselves`  |
+| `THEPL` → `them` | `TH*EPLS` → `themself` | `TW*EPLS` → `to themself` | `TW*EPLSZ` → `to themselves` |
+| `T` → `it`       | `*EUTS` → `itself`     | `TW*EUTS` → `to itself`   |                              |
+
+## `going` (Josiah & [Rabbitgrowth](https://discord.com/channels/136953735426473984/136953809409802240/947860229666779146))
+
+|                                        |                                  |                                      |
+|----------------------------------------|----------------------------------|--------------------------------------|
+| `TKPW` → `go`                          | `TKPWO` → `go to`                | `TKPWOG` → `going to`                |
+| `TKPWOBG` → `going to be`              | `TKPWOBGT` → `going to be it`    | `TKPWO*BGT` → `going to be the`      |
+| `TKPWOGT` → `going to it`              | `TKPWOBGD` → `going to be doing` | `TKPWOBGTD` → `going to be doing it` |
+| `TKPWO*BGTD` → `going to be doing the` | `STKPW-G` → `is going`           | `TKPWOFG` → `going to have`          |
+| `TKPWAUPB` → `gonna`                   | `TKPWAUB` → `gonna be`           |                                      |
+
+- here's a temporary measure before Jeff phrasing handles contractions elegantly.
+
+|                                   |                                 |                                        |
+|-----------------------------------|---------------------------------|----------------------------------------|
+| `*URGT` → `you're going to`       | `*URBGT` → `you're going to be` | `*URBGTD` → `you're going to be doing` |
+| `*UFRGT` → `you're going to have` | `*URGTD` → `you're going to do` | `*URGD` → `you're doing`               |
+| `WAO*ERGD` → `we're doing`        | `AO*EURGD` → `I'm doing`        | `SHAO*ERGD` → `she's doing`            |
+| `HAO*ERGD` → `he's doing`         | `TH*ERGD` → `they're doing`     | `TA*EGD` → `it's doing`                |
+
 # Plover Concepts
 
 - these concepts are not explicitly covered in plover theory (I think)
