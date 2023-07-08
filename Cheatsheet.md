@@ -562,8 +562,8 @@
 - use as last resort
 
 |                               |                                  |
-|-------------------------------|----------------------------------|
-| `TKAEU/S-Z` → `day after day` | `WUPBS/S-Z` → `once upon a time` |
+|-------------------------------|----------------------------------|---------------------------|
+| `TKAEU/S-Z` → `day after day` | `WUPBS/S-Z` → `once upon a time` | `WUPB/S-Z` → `one on one` |
 
 ###  `SKP-Z` → `_ and _` (Josiah)
 
