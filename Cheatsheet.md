@@ -412,7 +412,7 @@
 | `SPWA*EPBZ` → `antennaes`   | `SPWA*GS` → `antagonist`       | `SPWA*GSZ` → `antagonists`      |
 | `SPWAFBG` → `antagonistic`  | `SPWAGZ` → `antagonise`        | `SPWAGSZ` → `antagonises`       |
 
-## `AO` → `esi`
+## `AO(FT)` → `sist`
 
 |                              |                                 |
 |------------------------------|---------------------------------|
