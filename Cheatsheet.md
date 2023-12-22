@@ -18,6 +18,7 @@
 - preschwa starter order: a, e, i, o, u, e.g. `^TKEUGS` → `addition`, `^TK*EUGS` → `edition`)
 - Asterisk longest option, e.g. `TKPHAET` → `mediate`, `TKPHA*ET` → `meditate`
 - Asterisk change order `^` → `a`, e.g. `^TKO` → `ado`, `^TKO*` → `do a`
+- Asterisk less literal, e.g. `STKAOUS` → `seduce` `STKAO*US` → `disuse`
 - Alphabetical order approach, e.g. `PARPT` → `participaNt` `PA*RPT` → `participaTe`
 - Asterisk by word frequency is highly `unrecommended` because it requires more unnecessary memorisation in my opinion (plover and magnum do this). 
 
@@ -45,6 +46,7 @@
 | `TKPHAET` → `mediate` | `TKPHA*ET` → `meditate` |
 | `HOEUR` → `hero`      | `HO*EUR` → `hurry`      |
 | `SEUG` → `sig`        | `S*EUG` → `significant` |
+| `TKPWAEUT` → `gait`   | `TKPWA*EUT` → `debate`  |
 
 ### Compound Words
 
@@ -54,6 +56,12 @@
 | `HOEPL/PHAED` → `home made`   | `HOEPL/PHA*ED` → `homemade`   |
 | `WORLD/WAOEUD` → `world wide` | `WORLD/WAO*EUD` → `worldwide` |
 
+### Literal ([127 theory](https://discord.com/channels/136953735426473984/136953809409802240/1186179967491522562))
+
+|                           |                            |
+|---------------------------|----------------------------|
+| `THROEUFPB` → `to listen` | `THRO*EUFPB` → `listen to` |
+| `SKEURT` → `skirt`        | `SK*EURT` → `skitter`      |
 
 ### Alphabetical Order
 
@@ -189,7 +197,7 @@
 
 ## `*D` → `y` or `ly`
 
-- `y` (Josiah):
+- `y` (Josiah / Magnum):
 
 |                      |                        |                         |
 | -------------------- | ---------------------- | ----------------------- |
