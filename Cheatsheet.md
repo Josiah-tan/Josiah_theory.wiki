@@ -18,9 +18,9 @@
 - preschwa starter order: a, e, i, o, u, e.g. `^TKEUGS` → `addition`, `^TK*EUGS` → `edition`)
 - Asterisk longest option, e.g. `TKPHAET` → `mediate`, `TKPHA*ET` → `meditate`
 - Asterisk change order `^` → `a`, e.g. `^TKO` → `ado`, `^TKO*` → `do a`
-- Asterisk less literal word, e.g. `STKAOUS` → `seduce` `STKAO*US` → `disuse`
+- Asterisk less literal option, e.g. `STKAOUS` → `seduce` `STKAO*US` → `disuse`
 - Alphabetical order approach, e.g. `PARPT` → `participaNt` `PA*RPT` → `participaTe`
-- Asterisk by word frequency is highly `unrecommended` because it requires more unnecessary memorisation in my opinion (plover and magnum do this). 
+- Asterisk by usage frequency is highly `unrecommended` because it requires more unnecessary memorisation in my opinion (plover and magnum do this). Probably fine to asterisk conflicting words that are really, really rare though.
 
 ### Capitalisation
 
