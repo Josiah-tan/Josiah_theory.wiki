@@ -18,7 +18,7 @@
 - preschwa starter order: a, e, i, o, u, e.g. `^TKEUGS` → `addition`, `^TK*EUGS` → `edition`)
 - Asterisk longest option, e.g. `TKPHAET` → `mediate`, `TKPHA*ET` → `meditate`
 - Asterisk change order `^` → `a`, e.g. `^TKO` → `ado`, `^TKO*` → `do a`
-- Asterisk less literal, e.g. `STKAOUS` → `seduce` `STKAO*US` → `disuse`
+- Asterisk less literal word, e.g. `STKAOUS` → `seduce` `STKAO*US` → `disuse`
 - Alphabetical order approach, e.g. `PARPT` → `participaNt` `PA*RPT` → `participaTe`
 - Asterisk by word frequency is highly `unrecommended` because it requires more unnecessary memorisation in my opinion (plover and magnum do this). 
 
@@ -394,6 +394,18 @@
 | `*UFRGT` → `you're going to have` | `*URGTD` → `you're going to do` | `*URGD` → `you're doing`               |
 | `WAO*ERGD` → `we're doing`        | `AO*EURGD` → `I'm doing`        | `SHAO*ERGD` → `she's doing`            |
 | `HAO*ERGD` → `he's doing`         | `TH*ERGD` → `they're doing`     | `TA*EGD` → `it's doing`                |
+
+## `normal`, `formal`, `thermal` (Josiah)
+
+- skeletal ideas
+
+|                                |                              |                               |
+|--------------------------------|------------------------------|-------------------------------|
+| `TPHR-FRL` → `normal`          | `TPHR-FRLS` → `normalise`    | `TPHR-FRLDZ` → `normalised`   |
+| `TPHR-FRLGS` → `normalisation` | `TPHR-FRLGZ` → `normalising` | `TPR-FRL` → `formal`          |
+| `TPR-FRLS` → `formalise`       | `TPR-FRLDZ` → `formalised`   | `TPR-FRLGS` → `formalisation` |
+| `TPR-FRLT` → `formality`       | `TPR*FRLT` → `formulate`     | `TPR*FRLD` → `formally`       |
+| `THR-FRL` → `thermal`          | `TH*ERL` → `they're all`     |                               |
 
 # Plover Concepts
 
