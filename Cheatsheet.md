@@ -654,6 +654,16 @@
 | `PW*ES` → `best`  | `PW*EFS` → `best of`  | `PW*EFTS` → `best of the` | `PWEFTS` → `best of it` |
 | `HR*EUS` → `list` | `HR*EUFS` → `list of` | `HREUFT` → `lift`         |                         |
 
+
+## `SKHR` → `shr`
+
+|                       |                         |                      |                    |
+|-----------------------|-------------------------|----------------------|--------------------|
+| `SHRU` → `slue`       | `SKHRAOU` → `shrew`     | `SHRED` → `sled`     | `SKHRED` → `shred` |
+| `SHRAOEBG` → `sleek`  | `SKHRAOEBG` → `shriek`  | `SHRUG` → `slug`     | `SKHRUG` → `shrug` |
+| `SHR*EUPBG` → `slink` | `SKHR*EUPBG` → `shrink` | `SHREUPBG` → `sling` |                    |
+
+
 # [*BLT](https://github.com/hftf/roirpt) concepts
 
 ## Random Stuff
