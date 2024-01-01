@@ -677,6 +677,8 @@
 
 ### `SPW*` → `Vnth-`
 
+- note that `V` means `vowel`
+
 |                                        |                              |                                    |
 |----------------------------------------|------------------------------|------------------------------------|
 | `SPWAO*UFPL` → `enthusiasm`            | `SPWROEPLG` → `anthropology` | `SPWRO*EFRPL` → `anthropomorphism` |
@@ -754,6 +756,8 @@
 | `^TWHRAU/PHEGT` → `electromagnet` |                                   |                               |
 
 ## Nasal `Vn-` (*BLT)
+
+- note that `V` means `vowel`
 
 ### `^STKP` → `Vnj-` (*BLT)
 
