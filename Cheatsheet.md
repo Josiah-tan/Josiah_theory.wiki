@@ -16,7 +16,8 @@
 - Asterisk for contraction, e.g. `URT` → `you are the` `*URT` → `you're the`
 - Asterisk second stroke to differentiate between compound word, e.g. `SPAEUS/SHEUP` → `space ship` `SPAEUS/SH*EUP` → `spaceship`)
 - preschwa starter order: a, e, i, o, u, e.g. `^TKEUGS` → `addition`, `^TK*EUGS` → `edition`)
-- Asterisk longest option, e.g. `TKPHAET` → `mediate`, `TKPHA*ET` → `meditate`
+- Asterisk longest option (syllables), e.g. `KWAOEUT` → `quite` `KWAO*EUT` → `quiet`
+- Asterisk longest option (characters), e.g. `TKPHAET` → `mediate`, `TKPHA*ET` → `meditate`
 - Asterisk change order `^` → `a`, e.g. `^TKO` → `ado`, `^TKO*` → `do a`
 - Asterisk less literal option, e.g. `STKAOUS` → `seduce` `STKAO*US` → `disuse`
 - Alphabetical order approach, e.g. `PARPT` → `participaNt` `PA*RPT` → `participaTe`
@@ -39,14 +40,20 @@
 | `SOPBS` → `son is`    | `SO*PBS` → `son's`   | `SOPBZ` → `sons`    |
 | `PHOPLS` → `mom is`   | `PHO*PLS` → `mom's`  | `PHOPLZ` → `moms`   |
 
-### Longest Option
+### Longest Option (syllables) ([Harri](https://discord.com/channels/136953735426473984/136953809409802240/1190686014843387995))
+
+|                     |                         |
+|---------------------|-------------------------|
+| `KWAOEUT` → `quite` | `KWAO*EUT` → `quiet`    |
+| `SEUG` → `sig`      | `S*EUG` → `significant` |
+| `TKPWAEUT` → `gait` | `TKPWA*EUT` → `debate`  |
+
+### Longest Option (characters)
 
 |                       |                         |
 |-----------------------|-------------------------|
 | `TKPHAET` → `mediate` | `TKPHA*ET` → `meditate` |
 | `HOEUR` → `hero`      | `HO*EUR` → `hurry`      |
-| `SEUG` → `sig`        | `S*EUG` → `significant` |
-| `TKPWAEUT` → `gait`   | `TKPWA*EUT` → `debate`  |
 
 ### Compound Words
 
