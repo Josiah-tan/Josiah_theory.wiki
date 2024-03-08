@@ -19,13 +19,13 @@ Even though this theory is literally all about briefing don't start thinking tha
 It's free lol
 
 alright for real though:
-Most of the concepts that I teach in this theory are literally from every theory, and also I try to make things easily memorable and consistent, I don't do anything really dodgy, everything is done for a reason.
+Most of the concepts that I teach in this theory are literally inspired from (almost) every theory, and also I try to make things easily memorable and consistent, I don't do anything really dodgy, everything is done for a reason.
 
 Crafting everything about yourself is painful cause you will make a ton of mistakes and have to rewrite your muscle memory a lot, just learn this theory, literally written by a guy who went through all of the pain of learning + switching between like every theory to learn all of their disadvantages and advantages
 
 Of course one argument is that my theory may not go with your intuition of how a theory might work. I do agree that my intuition is not always "right", I still make changes cause there are still some things that I write suboptimally (leads to conflicts, etc). Stenographic intuition isn't a static thing, it can be changed depending on how much theory you know and experience you have.
 
-For instance, Aerick as a legendary stenographer who has been using plover for many, many years would find it difficult to switch to something like `-FB` → `v` (`PWHRAOEFB` → `believe` `PWHRAOEF` → `belief`) and -Z for pluralisation (`HRAEUS` → `lace` `HRAEUZ` → `lays`) even though both of these provide for more consistent outlines that require less memorisation, and the effects of this are shown in his theory with Lapwing.
+For instance, Aerick as a legendary stenographer who has been using plover for many, many years would find it difficult to switch to something like `-FB` → `v` (`PWHRAOEFB` → `believe` `PWHRAOEF` → `belief`) and -Z for pluralisation (`HRURBZ` → `lushes` `HRURBS` → `luscious`) even though both of these provide for more consistent outlines that require less memorisation, and the effects of this are shown in his theory with Lapwing.
 
 However, this isn't really his fault cause he didn't have that knowledge when starting on his journey with steno and undoing something that fundamental would be a trek for him.
 
@@ -103,3 +103,4 @@ Honestly, it is satisfying knowing that you are able to stroke common things lik
 ## magnum stuff:
 - `-FRPB` → `any`
 - `*FRP` → `him`
+
