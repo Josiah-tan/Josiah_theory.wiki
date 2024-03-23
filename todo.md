@@ -8,6 +8,8 @@ This theory is targeted towards general users of steno, the briefs and such are 
 if you want that stuff, go to magnum (it's not free though 😿)
 
 ## asterisking by frequency sucks:
+
+whenever you are writing you have to think to youself sometimes what would a court reporter consider this brief to be? But when you think about it you probably aren't going to be a court reporter, most likely you're like me, dabbling in multiple fields all the time, watching movies, youtube, writing theses, etc
 Frequency is often subjective: if steno was only to be used in court reporting, it makes sense to use frequency because that is a very specific domain. But given that open steno is targeted towards literally anyone, word frequency does not really make much sense. Of course if a word is really rare - like archaic - then we'd probably asterisk that.
 
 ## knowing briefs, and only briefs is a terrible idea
@@ -104,3 +106,24 @@ Honestly, it is satisfying knowing that you are able to stroke common things lik
 - `-FRPB` → `any`
 - `*FRP` → `him`
 
+##
+
+### AOEPBG for inge
+`KRAOEPBG` → `cringe` `SAOEPBG` → `singe`
+
+### misconceptions about writing short (cause of the way this theory is named)
+
+Writing short is not supposed to actually be to write everything in one stroke, for example I wouldn't one stroke (some rare word)
+
+You want to focus on common phrases and groups of words
+
+Sometimes you will be able to one stroke less common words
+
+### HAE → how's
+
+
+### -FGS → xation?
+`TPEUFGS` → `Physician` `TP*EUFGS` → `fixation`?
+`TPEUBGS` → `fix` `TP*EUBGS` → `fiction`
+
+`^TP*EUFGS` → `affixation` `^TPEUBGS` → `affix` `^TP*EUBGS` → `efficacy`
