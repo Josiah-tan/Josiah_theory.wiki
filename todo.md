@@ -127,3 +127,13 @@ Sometimes you will be able to one stroke less common words
 `TPEUBGS` → `fix` `TP*EUBGS` → `fiction`
 
 `^TP*EUFGS` → `affixation` `^TPEUBGS` → `affix` `^TP*EUBGS` → `efficacy`
+
+### harri's advice:
+
+Depending on how try hard you are there are two choices on how you can stack the dictionaries:
+
+Put Josiah theory on top of Lapwing theory: would require some more relearning like `TKPWE` → `get` and `TKPWET` → `get it` for example
+Otherwise it's fine to put Josiah theory below Lapwing if you don't want to remap too many things in your head (although it will be slightly less efficient)
+
+
+
