@@ -568,6 +568,9 @@
 
 ### `PWH` → `but`
 
+- originates from Frazier theory
+- magnum uses `TKPWHR`
+
 |                         |                           |
 |-------------------------|---------------------------|
 | `PWH-BLS` → `but their` | `PWH*BLS` → `but they're` |
