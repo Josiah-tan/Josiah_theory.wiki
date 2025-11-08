@@ -147,7 +147,7 @@
 
 |                             |                           |                              |
 |-----------------------------|---------------------------|------------------------------|
-| `PHAFRP` → `mature`         | `PHAFRPT` → `maturity`    | `PHAFRPLGS` → `maturation`   |
+| `PHAFRP` → `mature`         | `PHAFRPT` → `maturity`    | `PHAFRPGS` → `maturation`    |
 | `PHAFRPD` → `matured`       | `PHAFRPZ` → `matures`     | `PHAFRPLGS` → `maturational` |
 | `PREFRP` → `premature`      | `^PREFRP` → `a premature` | `PHA*FRPLD` → `maturely`     |
 | `PHAFRPL` → `maturely`      | `^PHAFRP` → `immature`    | `^PHAFRPT` → `immaturity`    |
