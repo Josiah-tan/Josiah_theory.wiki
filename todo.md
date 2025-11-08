@@ -21,28 +21,28 @@ Even though this theory is literally all about briefing don't start thinking tha
 It's free lol
 
 alright for real though:
-Most of the concepts that I teach in this theory are literally inspired from (almost) every theory, and also I try to make things easily memorable and consistent, I don't do anything really dodgy, everything is done for a reason.
+Most of the concepts that I teach in this theory are literally inspired from (almost) every theory, and also I try to make things easily memorable and consistent, I don't do anything really dodgy (most of the time), everything is done for a reason.
 
-Crafting everything about yourself is painful cause you will make a ton of mistakes and have to rewrite your muscle memory a lot, just learn this theory, literally written by a guy who went through all of the pain of learning + switching between like every theory to learn all of their disadvantages and advantages
+Crafting everything about yourself is painful cause you will make a ton of mistakes and have to rewrite your muscle memory a lot, just learn this theory, literally written by a guy who went through all of the pain of learning + switching between like every theory to learn all of their disadvantages and advantages.
 
 Of course one argument is that my theory may not go with your intuition of how a theory might work. I do agree that my intuition is not always "right", I still make changes cause there are still some things that I write suboptimally (leads to conflicts, etc). Stenographic intuition isn't a static thing, it can be changed depending on how much theory you know and experience you have.
 
-For instance, Aerick as a legendary stenographer who has been using plover for many, many years would find it difficult to switch to something like `-FB` → `v` (`PWHRAOEFB` → `believe` `PWHRAOEF` → `belief`) and -Z for pluralisation (`HRURBZ` → `lushes` `HRURBS` → `luscious`) even though both of these provide for more consistent outlines that require less memorisation, and the effects of this are shown in his theory with Lapwing.
+For instance, a Lapwing user might find difficult to switch to something like `-FB` → `v` (`PWHRAOEFB` → `believe` `PWHRAOEF` → `belief`) and -Z for pluralisation (`HRURBZ` → `lushes` `HRURBS` → `luscious`) even though both of these provide for more consistent outlines that require less memorisation.
 
-However, this isn't really his fault cause he didn't have that knowledge when starting on his journey with steno and undoing something that fundamental would be a trek for him.
+However, this isn't really the fault of the theory because the creator likely didn't have that knowledge when starting on his journey with steno.
 
 It's very likely that your intuition when you are just starting isn't exactly at my level yet, (unless you are just that good) but I reckon that my theory will give you a strong understanding of all of the fundamental principles of briefing before you start going your own way.
 
 ## why this theory sucks
 
-You need a full keyboard - that's right this theory is for:
+You need a full keyboard - yeah that's right, this theory is for:
 - ambidextrous humans (I mean come on guys just make keyboards with the same number of keys on both sides) 
 - humans who like to use their thumbs more (sometimes there are three keys for each thumb)
 - humans who use number bar for preinitial schwa (last resort I guess lol)
 
 ## good / bad things about this theory depending on your perspective
 
-Unlike Lapwing (which is mostly stable), I like to change up my theory whenever someone comes up with some new genius idea (like hefty cam - the goat) on the plover discord.
+Unlike Lapwing (which is mostly stable), I like to change up my theory whenever someone comes up with some new genius idea (like hefty cam / *BLT - the theory goat) on the plover discord.
 
 ## how to actually train (absolute beginner)
 
@@ -71,7 +71,7 @@ main aim is to reduce hesitation, (basically I'm just reiterating what Mark sugg
 
 # how to actually train (master)
 
-I am not a steno master so I don't know, maybe I'll fill this in when I get certified (if I am bothered enough → I might just end up do it for the clout)
+I am not a steno master so I don't know, maybe I'll fill this in when I get certified...
 
 ## benefits of training to write shorter
 
@@ -106,18 +106,15 @@ Honestly, it is satisfying knowing that you are able to stroke common things lik
 - `-FRPB` → `any`
 - `*FRP` → `him`
 
-##
 
 ### AOEPBG for inge
 `KRAOEPBG` → `cringe` `SAOEPBG` → `singe`
 
 ### misconceptions about writing short (cause of the way this theory is named)
 
-Writing short is not supposed to actually be to write everything in one stroke, for example I wouldn't one stroke (some rare word)
+Writing short is not supposed to actually be to write everything in one stroke, for example I wouldn't one stroke rare words like `KABG/TPOEPB` → `cacophony`
 
-You want to focus on common phrases and groups of words
-
-Sometimes you will be able to one stroke less common words
+Instead, you want to focus on one stroking common phrases and groups of words like `^SWH-BGT` → `when it comes to`, `WHAFLGTS` → `what is that` etc
 
 ### HAE → how's
 
